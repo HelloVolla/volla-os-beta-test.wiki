@@ -5,7 +5,7 @@ This article contains a high level overview of epics for the development of Voll
 | Build Environment            | Done        |                                                           |          |
 | Continuous Integration       | Done        |                                                           |          |
 | Deployment                   | In progress |                                                           |          |
-| F-Droid                      | Done        | No repository for fork yet                                | Beta     |
+| F-Droid                      | Done        |                                                           | Beta     |
 | OTA Channel                  | In progress | Using LineageOS updater                                   | Beta     |
 | Android 10 Update            |             |                                                           |          |
 | Volla System Apps            | In progress | No final decision for some apps yet                       | Beta     |
