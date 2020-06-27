@@ -1,0 +1,26 @@
+This article contains a high level overview of epics for the development of Volla OS. It's not a complete and final list but an agile draft.
+
+| Task                         | Status      | Comment                                                   | Release  |
+| ---------------------------- | ----------- | --------------------------------------------------------- | -------- |
+| Build Environment            | Done        |                                                           |          |
+| Continuous Integration       | Done        |                                                           |          |
+| Deployment                   | In progress |                                                           |          |
+| F-Droid                      | Done        | No repository for fork yet                                | Beta     |
+| OTA Channel                  | In progress | Using LineageOS updater                                   | Beta     |
+| Android 10 Update            |             |                                                           |          |
+| Volla System Apps            | In progress | No final decision for some apps yet                       | Beta     |
+| Volla Launcher               | Done        | The separate article                                      | Beta     |
+| Standard System Apps Removal |             | Hidden in launcher as workaround                          |          |
+| Adjusted Status Bar          | In Progress | Covered parts by of round corners                         | Beta     |
+| Hidden Navigation Bar        |             | Hidden in launcher as workaround                          | Beta     |
+| Volla App Settings           | In progress | Like color themes                                         |          |
+| Volla Lock Screen            |             | [See screenshots in project page](https://bit.ly/volla20) |          | 
+| Volla Background Image       |             |                                                           | Beta     |
+| Volla System Font            |             | Likely Selavik                                            |          |
+| Volla Ring Tone              | In progress |                                                           | Bets     |
+| Volla Boot Animation         | In progress |                                                           | Beta     |
+| Volla Sidebar                |             | Probably implemented by launcher                          |          |
+| Recovery Image               | In progress | Using TWRP                                                 |          |
+| Network control              |             |                                                 |          |
+
+                                        
