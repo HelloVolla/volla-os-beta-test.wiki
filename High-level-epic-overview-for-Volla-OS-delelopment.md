@@ -20,7 +20,8 @@ This article contains a high level overview of epics for the development of Voll
 | Volla Ring Tone              | In progress | Provisional AOSP default sounds                           |          |
 | Volla Boot Animation         | In progress |                                                           | Beta     |
 | Volla Sidebar                |             | Probably implemented by launcher                          |          |
-| Recovery Image               | In progress | Using TWRP                                                |          |
+| Recovery Image               | In progress | Maybe TWRP                                                |          |
+| CI for installer             |             | Integration in UBports installer for convenience          |          | 
 | Network control              |             |                                                           |          |
 
                                         
