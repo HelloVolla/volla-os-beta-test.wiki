@@ -7,18 +7,18 @@ This article contains a high level overview of epics for the development of Voll
 | F-Droid                      | Done        |                                                           | Beta     |
 | OTA Channel                  | Done        | Using LineageOS updater                                   | Beta     |
 | Android 10 Update            |             |                                                           |          |
-| Volla System Apps            | In progress | No final decision for some apps yet                       | Beta     |
+| Volla System Apps            | In progress | Revised apps need system update                           | Beta     |
 | Volla Launcher integration   | Done        | See separate article about development progress           | Beta     |
 | VPN                          | Done        | Optional from [Hide.me](https://hide.me)                  | Beta     |
 | Standard System Apps Removal |             | Hidden in launcher as workaround                          |          |
-| Adjusted Status Bar          | In Progress | Covered parts by of round corners                         | Beta     |
+| Adjusted Status Bar          | Done        |                                                           | Beta     |
 | Hidden Navigation Bar        |             | Hidden in launcher as workaround                          | Beta     |
 | Volla App Settings           | In progress | Like color themes                                         |          |
-| Volla Lock Screen            |             | [See screenshots in project page](https://bit.ly/volla20) |          | 
-| Volla Background Image       |             |                                                           | Beta     |
-| Volla System Font            |             | Likely Selavik                                            |          |
-| Volla Ring Tone              | In progress | Provisional AOSP default sounds                           |          |
-| Volla Boot Animation         | In progress |                                                           | Beta     |
+| Volla Lock Screen            | In progress | [See screenshots in project page](https://bit.ly/volla20) |          | 
+| Volla Background Image       | Done        | Needs system update                                       | Beta     |
+| Volla System Font            | Done        | Needs system update                                       |          |
+| Volla Ring Tone              | In progress | Needs system update. Custom sounds available              |          |
+| Volla Boot Animation         |             |                                                           | Beta     |
 | Volla Sidebar                |             | Probably implemented by launcher                          |          |
 | Recovery Image               | In progress | Maybe TWRP                                                |          |
 | CI for installer             |             | Integration in UBports installer for convenience          |          | 
