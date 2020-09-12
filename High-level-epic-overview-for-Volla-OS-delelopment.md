@@ -18,7 +18,7 @@ This article contains a high level overview of epics for the development of Voll
 | Volla Background Image       | Done        | Needs system update                                       | Beta     |
 | Volla System Font            | Done        | Needs system update                                       |          |
 | Volla Ring Tone              | In progress | Needs system update. Custom sounds available              |          |
-| Volla Boot Animation         |             |                                                           | Beta     |
+| Volla Boot Animation         | Done        |                                                           | Beta     |
 | Volla Sidebar                |             | Probably implemented by launcher                          |          |
 | Recovery Image               | In progress | Maybe TWRP                                                |          |
 | CI for installer             |             | Integration in UBports installer for convenience          |          | 
