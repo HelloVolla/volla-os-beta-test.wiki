@@ -17,10 +17,10 @@ This article contains a high level overview of epics for the development of Voll
 | Volla Lock Screen            | In progress | [See screenshots in project page](https://bit.ly/volla20) |          | 
 | Volla Background Image       | Done        | Needs system update                                       | Beta     |
 | Volla System Font            | Done        | Needs system update                                       |          |
-| Volla Ring Tone              | In progress | Needs system update. Custom sounds available              |          |
+| Volla Ring Tone              | Done        | Needs system update. Custom sounds available              |          |
 | Volla Boot Animation         | Done        |                                                           | Beta     |
 | Volla Sidebar                |             | Probably implemented by launcher                          |          |
-| Recovery Image               | In progress | Maybe TWRP                                                |          |
+| Recovery Image               | Done        |                                                           |          |
 | CI for installer             |             | Integration in UBports installer for convenience          |          | 
 | Network control              |             |                                                           |          |
 
