@@ -4,24 +4,24 @@ This article contains a high level overview of epics for the development of Voll
 | ---------------------------- | ----------- | --------------------------------------------------------- | -------- |
 | Build Environment            | Done        |                                                           |          |
 | Continuous Integration       | Done        |                                                           |          |
-| F-Droid                      | Done        |                                                           | Beta     |
-| OTA Channel                  | Done        | Using LineageOS updater                                   | Beta     |
-| Android 10 Update            |             |                                                           |          |
-| Volla System Apps            | In progress | Revised apps need system update                           | Beta     |
-| Volla Launcher integration   | Done        | See separate article about development progress           | Beta     |
-| VPN                          | Done        | Optional from [Hide.me](https://hide.me)                  | Beta     |
-| Standard System Apps Removal |             | Hidden in launcher as workaround                          |          |
-| Adjusted Status Bar          | Done        |                                                           | Beta     |
-| Hidden Navigation Bar        |             | Hidden in launcher as workaround                          | Beta     |
-| Volla App Settings           | In progress | Like color themes                                         |          |
-| Volla Lock Screen            | In progress | [See screenshots in project page](https://bit.ly/volla20) |          | 
-| Volla Background Image       | Done        | Needs system update                                       | Beta     |
-| Volla System Font            | Done        | Needs system update                                       |          |
-| Volla Ring Tone              | Done        | Needs system update. Custom sounds available              |          |
-| Volla Boot Animation         | Done        |                                                           | Beta     |
-| Volla Sidebar                |             | Probably implemented by launcher                          |          |
-| Recovery Image               | Done        |                                                           |          |
-| CI for installer             |             | Integration in UBports installer for convenience          |          | 
-| Network control              |             |                                                           |          |
+| F-Droid                      | Done        |                                                           | 9.0      |
+| OTA Channel                  | Done        | Using LineageOS updater                                   | 9.0      |
+| Android 10 Update            | In Progress |                                                           | 10.0     |
+| Volla System Apps            | Done        |                                                           | 9.0      |
+| Volla Launcher integration   | Done        | See separate article about development progress           | 9.0      |
+| VPN                          | Done        | Optional from [Hide.me](https://hide.me)                  | 9.0      |
+| Standard System Apps Removal |             |                                                           | 9.0      |
+| Adjusted Status Bar          | Done        |                                                           | 9.0      |
+| Hidden Navigation Bar        |             | Hidden in launcher as workaround                          | 9.0      |
+| Volla App Settings           | Beta        | More setting planned                                      | 9.0      |
+| Volla Lock Screen            | Beta        | Some margin adjustments necessary                         | 9.0      | 
+| Volla Background Image       | Done        |                                                           | 9.0      |
+| Volla System Font            | Done        |                                                           | 9.0      |
+| Volla Ring Tone              | Done        |                                                           | 9.0      |
+| Volla Boot Animation         | Done        |                                                           | 9.0      |
+| Volla Sidebar                | Planned     | Probably implemented by launcher                          |          |
+| Recovery Image               | Done        |                                                           | 9.0      |
+| CI for installer             | Beta        | Integration in UBports installer for convenience          | 9.0      | 
+| Network control              | Planned     | Controlling and blocking network connections              |          |
 
                                         
