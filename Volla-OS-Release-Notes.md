@@ -6,6 +6,7 @@
 
 ## Known issues
 
+* It may take some seconds before you can enter your SIM PIN after the first start
 * Volla launcher is not preset as default launcher
 * Keyboard is not preset for dark mode
 * Not exact margins of lock screen clock widget
