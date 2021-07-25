@@ -2,4 +2,10 @@
 
 * Update to AOSP 10 base system
 * System wide dark mode option
-* Update of system apps, in particular Settings, MMS/SMS, E-Mail and Camera
+* Update of system apps, in particular Settings, MMS/SMS and E-Mail
+
+## Known issues
+
+* Volla launcher is not preset as default launcher
+* Keyboard is not preset for dark mode
+* Not exact margins of lock screen clock widget
