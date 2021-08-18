@@ -1,10 +1,23 @@
 # Volla OS 10.0
 
+## 15 August
+
+* Fixed errors that occurred when opening, saving, exporting or moving files.
+* Fixed system font errors that caused some web pages to display text in small caps and to miss characters on a non-Latin keyboard. 
+* Fixed an error that caused changed system sounds to be reset after restarting the device.
+
+### Known issues
+
+* Update fails on devices that have been reset to factory defaults. A solution for these users is in the works. In the meantime, an update can be performed via the SD card in this case. 
+* Some apps like the camera show an error message for a missing location service. However, a location service is available on the system and can be used in the map app.
+
+## 26 July
+
 * Update to AOSP 10 base system
 * System wide dark mode option
 * Update of system apps, in particular Settings, MMS/SMS and E-Mail
 
-## Known issues
+### Known issues
 
 * It may take some seconds before you can enter your SIM PIN after the first start
 * Keyboard is not preset for dark mode
