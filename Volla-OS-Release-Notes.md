@@ -1,5 +1,13 @@
 # Volla OS 10.0
 
+## 23 August
+
+* Fixed download error of updates for users, that are resetting their device to factory settings.
+
+### Known issues
+
+* Some apps like the camera show an error message for a missing location service. However, a location service is available on the system and can be used in the map app.
+
 ## 15 August
 
 * Fixed errors that occurred when opening, saving, exporting or moving files.
