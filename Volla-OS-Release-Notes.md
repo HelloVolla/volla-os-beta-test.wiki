@@ -1,4 +1,27 @@
-# Volla OS 10.0
+# Volla OS 10.1 (Volla Phone X)
+
+## 13 September
+
+* Fix for some apps with a web view, that crashed before
+* Fix for charging mode, that shows an animated battery
+
+## Known issues
+
+* Charging mode starts with an empty battery image
+
+# Volla OS 10.0 (Volla Phone)
+
+## 13 September
+
+* Fixed location service error message
+* Fixed charging mode, that starts with a Volla logo now
+* Introduced backup option
+* Introduced color switch for simple apps
+
+### Known issues
+
+* Startup wizard including restore option form backup not yet implemented
+* System light/dark mode switch from Volla launcher not yet working
 
 ## 23 August
 
