@@ -5,7 +5,7 @@
 * Fix for some apps with a web view, that crashed before
 * Fix for charging mode, that shows an animated battery
 
-## Known issues
+### Known issues
 
 * Charging mode starts with an empty battery image
 
@@ -15,6 +15,10 @@
 
 * Startup wizard with including restore option
 * System light/dark mode switch from Volla launcher
+
+### Known issues
+
+* In some cases, the backup option is not shown in the system settings
 
 ## 13 September
 
