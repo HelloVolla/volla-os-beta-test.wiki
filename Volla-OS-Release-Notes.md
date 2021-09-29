@@ -11,6 +11,11 @@
 
 # Volla OS 10.0 (Volla Phone)
 
+## 27 September
+
+* Startup wizard with including restore option
+* System light/dark mode switch from Volla launcher
+
 ## 13 September
 
 * Fixed location service error message
