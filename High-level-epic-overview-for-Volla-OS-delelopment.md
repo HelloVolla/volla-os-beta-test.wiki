@@ -6,14 +6,14 @@ This article contains a high level overview of epics for the development of Voll
 | Continuous Integration       | Done        |                                                           |          |
 | F-Droid                      | Done        |                                                           | 9.0      |
 | OTA Channel                  | Done        | Using LineageOS updater                                   | 9.0      |
-| Android 10 Update            | In Progress |                                                           | 10.0     |
+| Android 10 Update            | Done        |                                                           | 10.0     |
 | Volla System Apps            | Done        |                                                           | 9.0      |
 | Volla Launcher integration   | Done        | See separate article about development progress           | 9.0      |
 | VPN                          | Done        | Optional from [Hide.me](https://hide.me)                  | 9.0      |
-| Standard System Apps Removal |             |                                                           | 9.0      |
+| Standard System Apps Removal | Done        |                                                           | 9.0      |
 | Adjusted Status Bar          | Done        |                                                           | 9.0      |
 | Hidden Navigation Bar        |             | Hidden in launcher as workaround                          | 9.0      |
-| Volla App Settings           | Beta        | More setting planned                                      | 9.0      |
+| Volla App Settings           | Done        | More setting planned                                      | 9.0      |
 | Volla Lock Screen            | Beta        | Some margin adjustments necessary                         | 9.0      | 
 | Volla Background Image       | Done        |                                                           | 9.0      |
 | Volla System Font            | Done        |                                                           | 9.0      |
