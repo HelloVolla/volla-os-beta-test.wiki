@@ -4,7 +4,7 @@
 
 * Includes the AOSP October security patch
 * Wifi optimization by fixing 40Mhz channel of 2.4Ghz band
-* Adding a non Google Network Location Provider (NLP) for faster location access of Assisted Global Positioning Service (A-GPS) 
+* Adding a non Google Network Location Provider (NLP) from Mozilla for faster location access of Assisted Global Positioning Service (A-GPS) 
 * Optimization of battery consumption behaviour
 
 ## 13 September
