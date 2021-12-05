@@ -1,5 +1,11 @@
 # Volla OS 10.1 (Volla Phone X)
 
+## 5 December
+
+* Fixed connection to Vodafone network in Germany
+* Fixed connection to Hide.me VPN with automatic protocol selection.
+* Changed network connection check from gstatic.com to own server in Germany. 
+
 ## 14 October
 
 * Includes the AOSP October security patch
