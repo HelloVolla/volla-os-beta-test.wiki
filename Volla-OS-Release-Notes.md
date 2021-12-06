@@ -24,7 +24,13 @@
 
 # Volla OS 10.0 (Volla Phone)
 
-## 27 September
+## 7 December (Estimated release date)
+
+* Security Patch from October 2021
+* Fixed connection to Hide.me VPN with automatic protocol selection.
+* Changed network connection check from gstatic.com to own server in Germany. 
+
+## 26 September
 
 * Startup wizard with including restore option
 * System light/dark mode switch from Volla launcher
