@@ -1,5 +1,10 @@
 # Volla OS 10.1 (Volla Phone X)
 
+## 3 January
+
+* Fixed bug for photos taken with the front camera that were not saved. 
+* December 5 security patch.
+
 ## 5 December
 
 * Fixed connection to Vodafone network in Germany
