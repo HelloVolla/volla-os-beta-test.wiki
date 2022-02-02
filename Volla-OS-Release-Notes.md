@@ -29,7 +29,13 @@
 
 # Volla OS 10.0 (Volla Phone)
 
-## 7 December (Estimated release date)
+## 31 January
+
+* Security Patch from January 2022
+* Alternative location service (Unified NLP) for AGPS
+* Fixed visibility of backup feature in system settings
+
+## 11 December 
 
 * Security Patch from October 2021
 * Fixed connection to Hide.me VPN with automatic protocol selection.
