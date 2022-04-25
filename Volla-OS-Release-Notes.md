@@ -1,3 +1,19 @@
+# Volla OS 11.1 (Volla Phone, Volla Phone X)
+
+## 20 April
+
+* Major release update based on Android 11
+* Customized AOSP messenger app with adjusted colors
+* Customized AOSP phone app with adjusted colors as recommended primary phone app
+ 
+### Known issues
+
+* If you miss contacts from your SIM card you can import them with the following steps:
+  1. Open the phone app.
+  2. Dial `*#*#4636#*#*`.
+  3. Tap on the first menu entry for phone information.
+  4. Select importing the SIM contacts from the three-dot-menu in the upper right corner.
+
 # Volla OS 10.1 (Volla Phone X)
 
 ## 3 January
