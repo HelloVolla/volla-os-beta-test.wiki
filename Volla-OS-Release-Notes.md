@@ -1,6 +1,6 @@
 # Volla OS 11.1 (Volla Phone, Volla Phone X)
 
-## 20 April
+## 20 April 2022
 
 * Major release update based on Android 11
 * Customized AOSP messenger app with adjusted colors
@@ -16,25 +16,29 @@
 
 # Volla OS 10.1 (Volla Phone X)
 
-## 3 January
+## 25 April 2022
+
+* Patched updater app to enable major release update
+
+## 3 January 2022
 
 * Fixed bug for photos taken with the front camera that were not saved. 
 * December 5 security patch.
 
-## 5 December
+## 5 December 2021
 
 * Fixed connection to Vodafone network in Germany
 * Fixed connection to Hide.me VPN with automatic protocol selection.
 * Changed network connection check from gstatic.com to own server in Germany. 
 
-## 14 October
+## 14 October 2021
 
 * Includes the AOSP October security patch
 * Wifi optimization by fixing 40Mhz channel of 2.4Ghz band
 * Adding a non Google Network Location Provider (NLP) from Mozilla for faster location access of Assisted Global Positioning Service (A-GPS) 
 * Optimization of battery consumption behaviour
 
-## 13 September
+## 13 September 2021
 
 * Fix for some apps with a web view, that crashed before
 * Fix for charging mode, that shows an animated battery
@@ -45,19 +49,19 @@
 
 # Volla OS 10.0 (Volla Phone)
 
-## 31 January
+## 31 January 2022
 
 * Security Patch from January 2022
 * Alternative location service (Unified NLP) for AGPS
 * Fixed visibility of backup feature in system settings
 
-## 11 December 
+## 11 December 2021
 
 * Security Patch from October 2021
 * Fixed connection to Hide.me VPN with automatic protocol selection.
 * Changed network connection check from gstatic.com to own server in Germany. 
 
-## 26 September
+## 26 September 2021
 
 * Startup wizard with including restore option
 * System light/dark mode switch from Volla launcher
@@ -66,7 +70,7 @@
 
 * In some cases, the backup option is not shown in the system settings
 
-## 13 September
+## 13 September 2021
 
 * Fixed location service error message
 * Fixed charging mode, that starts with a Volla logo now
@@ -78,7 +82,7 @@
 * Startup wizard including restore option form backup not yet implemented
 * System light/dark mode switch from Volla launcher not yet working
 
-## 23 August
+## 23 August 2021
 
 * Fixed download error of updates for users, that are resetting their device to factory settings.
 
@@ -86,7 +90,7 @@
 
 * Some apps like the camera show an error message for a missing location service. However, a location service is available on the system and can be used in the map app.
 
-## 15 August
+## 15 August 2021
 
 * Fixed errors that occurred when opening, saving, exporting or moving files.
 * Fixed system font errors that caused some web pages to display text in small caps and to miss characters on a non-Latin keyboard. 
@@ -97,7 +101,7 @@
 * Update fails on devices that have been reset to factory defaults. A solution for these users is in the works. In the meantime, an update can be performed via the SD card in this case. 
 * Some apps like the camera show an error message for a missing location service. However, a location service is available on the system and can be used in the map app.
 
-## 26 July
+## 26 July 2021
 
 * Update to AOSP 10 base system
 * System wide dark mode option
