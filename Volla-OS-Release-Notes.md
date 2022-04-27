@@ -49,6 +49,14 @@
 
 # Volla OS 10.0 (Volla Phone)
 
+## 26 April 2022
+
+* Patched updater app to enable major release update
+
+### Known issues
+
+* Sometimes, the screen is black, if you tap on the home button or unlock the device. Just tap on the screen to get the springboard.
+
 ## 31 January 2022
 
 * Security Patch from January 2022
