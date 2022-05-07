@@ -1,6 +1,6 @@
 # Volla OS 11.1 (Volla Phone, Volla Phone X)
 
-## 20 April 2022
+## 2. May 2022
 
 * Major release update based on Android 11
 * Customized AOSP messenger app with adjusted colors
