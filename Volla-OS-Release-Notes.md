@@ -5,6 +5,11 @@
 * Major release update based on Android 11
 * Customized AOSP messenger app with adjusted colors
 * Customized AOSP phone app with adjusted colors as recommended primary phone app
+
+### Known issues
+
+* Missing IMS registration for parallel phone calls and data transfer.
+* Missing IP-Address for other devices using the hotspot feature.
  
 ### Known issues
 
