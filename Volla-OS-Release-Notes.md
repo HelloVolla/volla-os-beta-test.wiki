@@ -5,12 +5,12 @@
 * Major release update based on Android 11
 * Customized AOSP messenger app with adjusted colors
 * Customized AOSP phone app with adjusted colors as recommended primary phone app
+* Limited shared file store access of some apps
 
 ### Known issues
 
 * Missing IMS registration for parallel phone calls and data transfer on Volla Phone.
 * Missing IP-Address for other devices using the hotspot feature on Volla Phone. 
-* Limited shared file store access of some apps
  
 ### Known issues
 
