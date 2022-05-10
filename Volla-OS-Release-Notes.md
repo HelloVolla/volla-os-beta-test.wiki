@@ -9,7 +9,8 @@
 ### Known issues
 
 * Missing IMS registration for parallel phone calls and data transfer on Volla Phone.
-* Missing IP-Address for other devices using the hotspot feature on Volla Phone.
+* Missing IP-Address for other devices using the hotspot feature on Volla Phone. 
+* Limited shared file store access of some apps
  
 ### Known issues
 
