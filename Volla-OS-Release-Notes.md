@@ -1,11 +1,17 @@
 # Volla OS 11.1 (Volla Phone, Volla Phone X)
 
+## 15. May 2022
+
+* Fix for failing IMS registration on Volla Phone.
+* Fix for failing connection to the Volla Phone as a wifi hotspot.
+* Intermediate file access rights similar to Android 10.
+
 ## 2. May 2022
 
 * Major release update based on Android 11
 * Customized AOSP messenger app with adjusted colors
 * Customized AOSP phone app with adjusted colors as recommended primary phone app
-* Limited shared file store access of some apps
+* Limited shared file store access as part of Android 11 security improvement
 
 ### Known issues
 
