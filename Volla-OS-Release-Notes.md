@@ -1,5 +1,9 @@
 # Volla OS 11.1 (Volla Phone, Volla Phone X)
 
+## 17. May 2022
+
+* Re-introducing Miracast streaming
+
 ## 15. May 2022
 
 * Fix for failing IMS registration on Volla Phone.
