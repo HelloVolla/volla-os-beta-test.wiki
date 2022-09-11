@@ -1,4 +1,15 @@
-# Volla OS 11.1 (Volla Phone, Volla Phone X)
+# Volla OS 11.1 (Volla Phone 22)
+
+## 23. August 2022
+
+* Performance improvement with fix of delays while typing
+
+### Known issues
+
+* Random reboots (fixed in recent beta release)
+* Battery drain in security mode without domain definition
+
+# Volla OS 11.1 (Volla Phone, Volla Phone X
 
 ## 17. May 2022
 
