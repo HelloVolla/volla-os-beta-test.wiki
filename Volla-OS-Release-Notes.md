@@ -11,6 +11,18 @@
 
 # Volla OS 11.1 (Volla Phone, Volla Phone X
 
+## 11. September 2022
+
+* Introduces Security mode
+* Security Update
+* Overall performance improvement
+
+### Known issues
+
+* Receiving a MMS reply creates a new conversation group 
+
+######
+
 ## 17. May 2022
 
 * Re-introducing Miracast streaming
