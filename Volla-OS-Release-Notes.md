@@ -1,5 +1,9 @@
 # Volla OS 11.1 (Volla Phone 22)
 
+## 13.September 2022
+
+* Fix for random reboots
+
 ## 23. August 2022
 
 * Performance improvement with fix of delays while typing
