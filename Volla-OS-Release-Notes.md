@@ -1,6 +1,15 @@
 # Volla OS 11.1 (Volla Phone 22)
 
-## 13.September 2022
+## 20. September 2022 (Beta)
+
+* Enhanced security mode settings:
+  * Added back button to action bar and excluded its app from recent to have constant UX with settings app
+  * Added clear all button to remove all the domains in list
+  * Added import button, to import list of domains to block from file. File syntax is quite simple. Lines starting with # are ignored as comments and as the other lines if matches with a domain pattern gets included 
+  * Fixed potential battery loss due to DNS service small crashes
+  * Fixed handling removed apps in case they’re included in the blocked apps list
+
+## 13. September 2022
 
 * Fix for random reboots
 
