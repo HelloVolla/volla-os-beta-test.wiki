@@ -1,30 +1,21 @@
-# Volla OS 11.1 (Volla Phone 22)
+# Volla OS 11.1
 
-## 20. September 2022 (Beta)
+## 17. October 2022 (Volla Phone, Volla Phone 22)
 
+* Option for Sailfish OS as a 2nd operating system (Volla Phone 22 only)
 * Enhanced security mode settings:
   * Added back button to action bar and excluded its app from recent to have constant UX with settings app
   * Added clear all button to remove all the domains in list
   * Added import button, to import list of domains to block from file. File syntax is quite simple. Lines starting with # are ignored as comments and as the other lines if matches with a domain pattern gets included 
   * Fixed potential battery loss due to DNS service small crashes
-  * Fixed handling removed apps in case they’re included in the blocked apps list
+  * Fixed handling removed apps in case they’re included in the blocked apps list.
+* Fix for lost IMEI numbers after installing Volla OS with UBports installeer.
 
-## 13. September 2022
+## 13. September 2022 (Volla Phone 22)
 
 * Fix for random reboots
 
-## 23. August 2022
-
-* Performance improvement with fix of delays while typing
-
-### Known issues
-
-* Random reboots (fixed in recent beta release)
-* Battery drain in security mode without domain definition
-
-# Volla OS 11.1 (Volla Phone, Volla Phone X
-
-## 11. September 2022
+## 11. September 2022 (Volla Phone, Volla Phone X)
 
 * Introduces Security mode
 * Security Update
@@ -34,7 +25,14 @@
 
 * Receiving a MMS reply creates a new conversation group 
 
-######
+## 23. August 2022 (Volla Phone 22)
+
+* Performance improvement with fix of delays while typing
+
+### Known issues
+
+* Random reboots (fixed in recent beta release)
+* Battery drain in security mode without domain definition
 
 ## 17. May 2022
 
