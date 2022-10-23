@@ -1,5 +1,10 @@
 # Volla OS 11.1
 
+## 23. October 2022 (Volla Phone X)
+
+* Introduction of multi boot feature with Ubuntu Touch as a 2nd operating system
+* Fixes and improvements of the recent update for Volla Phone and Volla Phone 22
+
 ## 17. October 2022 (Volla Phone, Volla Phone 22)
 
 * Option for Sailfish OS as a 2nd operating system (Volla Phone 22 only)
@@ -8,8 +13,9 @@
   * Added clear all button to remove all the domains in list
   * Added import button, to import list of domains to block from file. File syntax is quite simple. Lines starting with # are ignored as comments and as the other lines if matches with a domain pattern gets included 
   * Fixed potential battery loss due to DNS service small crashes
-  * Fixed handling removed apps in case they’re included in the blocked apps list.
-* Fix for lost IMEI numbers after installing Volla OS with UBports installeer.
+  * Fixed handling removed apps in case they’re included in the blocked apps list
+* Fix for lost IMEI numbers after installing Volla OS with UBports installer
+* Optional limitation of battery charging level to protect the battery, if the device is 
 
 ## 13. September 2022 (Volla Phone 22)
 
