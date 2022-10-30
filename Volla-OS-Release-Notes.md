@@ -1,5 +1,9 @@
 # Volla OS 11.1
 
+## 29. October 2022 (Volla Phone X)
+
+* Fix for Volla Boot Manager. In some cases a serious error message was shown with inserted SD card.
+
 ## 23. October 2022 (Volla Phone X)
 
 * Introduction of multi boot feature with Ubuntu Touch as a 2nd operating system
