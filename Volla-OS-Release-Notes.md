@@ -1,5 +1,15 @@
 # Volla OS 11.1
 
+## 14. November 2022 (Volla Phone 22)
+
+* Introducing optional activation of microG for simulating Google Play Services
+* Introducing service for integrating Signal in Volla launcher
+* Fix for finishing calls if called party rejects a call
+
+### Known issues
+
+* Login to Google account in microG settings fails
+
 ## 29. October 2022 (Volla Phone X)
 
 * Fix for Volla Boot Manager. In some cases a serious error message was shown with inserted SD card.
