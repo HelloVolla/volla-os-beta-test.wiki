@@ -1,6 +1,6 @@
 # Volla OS 11.1
 
-## 14. November 2022 (Volla Phone 22)
+## 14. November 2022 Beta (Volla Phone 22)
 
 * Introducing optional activation of microG for simulating Google Play Services
 * Introducing service for integrating Signal in Volla launcher
