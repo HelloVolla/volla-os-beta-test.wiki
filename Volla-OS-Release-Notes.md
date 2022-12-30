@@ -1,9 +1,10 @@
 # Volla OS 11.1
 
-## 14. November 2022 Beta (Volla Phone 22)
+## 29. Dezember 2022
 
 * Introducing optional activation of microG for simulating Google Play Services
-* Introducing service for integrating Signal in Volla launcher
+* Introducing black and white list templates for security mode
+* Android security update of December
 * Fix for finishing calls if called party rejects a call
 
 ### Known issues
