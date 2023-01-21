@@ -1,5 +1,9 @@
 # Volla OS 11.1
 
+## 11. January 2023
+
+* Fix for infinite start-stop-loop of launcher, if updates where made from older launcher releases
+
 ## 29. Dezember 2022
 
 * Introducing optional activation of microG for simulating Google Play Services
