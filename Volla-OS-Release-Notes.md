@@ -1,5 +1,11 @@
 # Volla OS 11.1
 
+## 19. June 2023 (Volla Phone 22)
+
+* Recent Android Security Patch 
+* Preparation for Volla OS 12 update with warning regarding 2nd operating system
+* Fix for some Bluetooth headsets like Teufel
+
 ## 11. January 2023
 
 * Fix for infinite start-stop-loop of launcher, if updates where made from older launcher releases
