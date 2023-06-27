@@ -1,3 +1,20 @@
+# Volla OS 12.1
+
+## 25. June 2023 (Volla Phone)
+
+* Default Volla launcher with Signal integration
+* Android 12 base system
+* Android securty patch from June 5, 2023
+* New lockscreen with dynamic clock size
+* New system font for all apps including launcher
+* New default wallpaper
+* New security features like global camera and microphone toggle
+* MitID suppport for Danish users
+
+### Known issues
+
+* Postponed release of speech-to-text
+
 # Volla OS 11.1
 
 ## 16. June 2023 (Volla Phone 22)
