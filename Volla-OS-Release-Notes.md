@@ -1,5 +1,34 @@
 # Volla OS 12.1
 
+## September 2023 (Pending)
+
+* Introducing Ubuntu Touch for multi boot feature (Volla Phone X23)
+* Introducing eSIM support and management (Volla Phone X23)
+* Introducing Wifi internet access and hotspot at the same time (Volla Phone 22, Volla Phone X23)
+* Hidden IMSI number for SUPL requests for A-GPS
+* Removed deprecated Android Beam
+* Renoved NFC trigger for deprecated system profile management
+* Fix for random reboots, if 2nd SIM card slot is used (Volla Phone 23)
+* Fix for crashing AOSP Mail app at startup (Volla Phone of 1st generation)
+* Fox for audio over USB-C (Volla Phone of 1st generation)
+* Fix for lost internet connection if permanent VPN connection is activated in system settings
+* Fix for not applied battery charging limit (Volla Phone 22, Volla Phone X23)
+* Fix for sd card partitioning arror in Volla Boot Manager (Volla Phone X23)
+* Fix for missing volume control for hands free calls (Volla Phone 22)
+* Fix for missing vibration for user interaction with system user interface
+* Fix for missing swipe gesture support of fingerprint sensor to open quick settings
+* Muli GPU security patch
+
+### Known issues
+
+* In some cases, SIM cards are not recognized in Volla Phone 23. In this case, use the other SIM slot.
+* In some cases, the device cannot log into the Wifi hotspot of a Fritzbox. Please change the encryption to WPA/WPA2-Personell.
+
+### In preparation
+
+* Speech to text as announced for Volla OS 12
+* Text to speech
+
 ## 25. June 2023 (Volla Phone)
 
 * Default Volla launcher with Signal integration
