@@ -1,6 +1,6 @@
 # Volla OS 12.1
 
-## September 2023 (Pending)
+## September 2023 (Pending for all device models)
 
 * Introducing Ubuntu Touch for multi boot feature (Volla Phone X23)
 * Introducing eSIM support and management (Volla Phone X23)
