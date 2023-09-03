@@ -17,7 +17,7 @@
 * Fix for missing volume control for hands free calls (Volla Phone 22)
 * Fix for missing vibration for user interaction with system user interface
 * Fix for missing swipe gesture support of fingerprint sensor to open quick settings
-* Muli GPU security patch
+* Mali GPU security patch
 * Updated vendor firmware & modem from Mediatek security update (Volla Phone 22, Volla Phone X23)
 * Updated Android security uodate
 
