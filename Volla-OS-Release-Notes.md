@@ -10,7 +10,7 @@
 * Renoved NFC trigger for deprecated system profile management
 * Fix for random reboots, if 2nd SIM card slot is used (Volla Phone 23)
 * Fix for crashing AOSP Mail app at startup (Volla Phone of 1st generation)
-* Fox for audio over USB-C (Volla Phone of 1st generation)
+* Fix for audio over USB-C (Volla Phone of 1st generation)
 * Fix for lost internet connection if permanent VPN connection is activated in system settings
 * Fix for not applied battery charging limit (Volla Phone 22, Volla Phone X23)
 * Fix for sd card partitioning arror in Volla Boot Manager (Volla Phone X23)
