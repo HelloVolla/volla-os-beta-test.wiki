@@ -18,7 +18,7 @@
 * Fix for missing vibration for user interaction with system user interface
 * Fix for missing swipe gesture support of fingerprint sensor to open quick settings
 * Mali GPU security patch
-* Updated vendor firmware & modem driver from Mediatek security update (Volla Phone 22, Volla Phone X23)
+* Updated vendor libraries, firmware & modem driver from Mediatek security update (Volla Phone 22, Volla Phone X23)
 * Updated Android security uodate
 
 ### Known issues
