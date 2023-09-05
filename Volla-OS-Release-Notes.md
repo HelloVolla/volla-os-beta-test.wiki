@@ -23,12 +23,14 @@
 
 ### Known issues
 
+* No avualable OS for multi boot feature (Volla Phone 22)
 * Audio over USB-C is not owrking for phone calls (Volla Phone of 1st generation)
 * In some cases, SIM cards are not recognized in Volla Phone 23. In this case, use the other SIM slot.
 * In some cases, the device cannot log into the Wifi hotspot of a Fritzbox. Please change the encryption to WPA/WPA2-Personell.
 
 ### In preparation
 
+* Ubuntu Touch update for multi boot feature (Volla Phone 22)
 * Speech to text as announced for Volla OS 12
 * Text to speech
 
