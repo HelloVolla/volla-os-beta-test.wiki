@@ -1,6 +1,6 @@
 # Volla OS 12.1
 
-## September 2023 (Pending for all device models)
+## 07. - 10. September 2023
 
 * Introducing Ubuntu Touch for multi boot feature (Volla Phone X23)
 * Introducing eSIM support and management (Volla Phone X23)
@@ -24,6 +24,7 @@
 ### Known issues
 
 * No avualable OS for multi boot feature (Volla Phone 22)
+* VoWifi is not working for most carrier
 * Audio over USB-C is not owrking for phone calls (Volla Phone of 1st generation)
 * In some cases, SIM cards are not recognized in Volla Phone 23. In this case, use the other SIM slot.
 * In some cases, the device cannot log into the Wifi hotspot of a Fritzbox. Please change the encryption to WPA/WPA2-Personell.
