@@ -4,7 +4,7 @@
 
 * Hot fix for package cache
 
-## 07. - 10. September 2023
+## 07. - 10. September 2023 (Volla Phone of 1st generation, Volla Phone 22, Volla Phone X23)
 
 * Introducing Ubuntu Touch for multi boot feature (Volla Phone X23)
 * Introducing eSIM support and management (Volla Phone X23)
