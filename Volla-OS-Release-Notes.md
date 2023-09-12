@@ -1,5 +1,9 @@
 # Volla OS 12.1
 
+## 12. September 2023
+
+* Hot fix for package cache
+
 ## 07. - 10. September 2023
 
 * Introducing Ubuntu Touch for multi boot feature (Volla Phone X23)
