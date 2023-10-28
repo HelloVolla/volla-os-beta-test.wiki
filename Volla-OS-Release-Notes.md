@@ -1,10 +1,19 @@
 # Volla OS 12.1
 
+## 26. October (Volla Phone of 1st generation, Volla Phone X
+
+* Android October security update
+
+### Known issues
+
+* Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+* Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+
 ## 12. September 2023
 
 * Hot fix for package cache
 
-## 07. - 10. September 2023 (Volla Phone of 1st generation, Volla Phone 22, Volla Phone X23)
+## 11. September 2023 (Volla Phone of 1st generation, Volla Phone 22, Volla Phone X23)
 
 * Introducing Ubuntu Touch for multi boot feature (Volla Phone X23)
 * Introducing eSIM support and management (Volla Phone X23)
