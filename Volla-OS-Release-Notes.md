@@ -1,5 +1,11 @@
 # Volla OS 12.1
 
+## 28. October (Volla Phone X23)
+
+- Android October security update 
+- Fix for not recognized SIMs by firmware update
+- Fix for FM radio app
+
 ## 26. October (Volla Phone of 1st generation, Volla Phone X
 
 * Android October security update
