@@ -28,7 +28,7 @@
 
 * Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
 * Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
-- Speech-to-text not yet published
+* Speech-to-text not yet published
 
 ## 12. September 2023
 
