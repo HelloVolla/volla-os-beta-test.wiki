@@ -4,12 +4,21 @@
 
 - Android October security update 
 - Fix for wrong serial number
+- Fix for volume control for hands free call mode
 
-## 28. October (Volla Phone X23)
+### Known issues
+
+- Speech-to-text not yet published
+
+## 28. October (Volla Phone X23) - PENDING
 
 - Android October security update 
 - Fix for not recognized SIMs by firmware update
 - Fix for FM radio app
+
+### Known issues
+
+- Speech-to-text not yet published
 
 ## 26. - 29. October (Volla Phone of 1st generation, Volla Phone X
 
@@ -19,6 +28,7 @@
 
 * Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
 * Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+- Speech-to-text not yet published
 
 ## 12. September 2023
 
