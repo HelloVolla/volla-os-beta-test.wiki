@@ -9,7 +9,7 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Messenger | Messaging     | AOSP            |                                                                        | ✓         |
 | Camera    | Camera        | BSP             | **Mediatek**                                                           | ✓         | 
 | Mail      | Mail          | AOSP            | Until early Volla OS 11.1 of May 2022                                  | ✓         |
-| Mail      | K0            | F-Droid, Aurora | [Repository](https://github.com/thundernest/k-9)                       | ✓         |
+| Mail      | K9            | F-Droid, Aurora | [Repository](https://github.com/thundernest/k-9)                       | ✓         |
 | Settings  | Settings      | AOSP            |                                                                        | ✓         |
 | Clock     | Clock         | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Clock)        | ✓         |
 | Launcher  | Volla         | -               |                                                                        | ✓         |
