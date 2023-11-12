@@ -4,9 +4,9 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | --------- | ------------- | --------------- | ---------------------------------------------------------------------- | --------- |
 | Dialer    | Dialer        | AOSP            |                                                                        | ✓         |
 | Dialer    | Dialer        | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Dialer)       | ✓         |
-| Messanger | Signal        | F-Droid         | [Repository](https://github.com/signalapp/Signal-Android)              |           | 
-| Messanger | Silence       | Aurora          | [Repository](https://f-droid.org/en/packages/org.smssecure.smssecure)  |           |  
-| Mesaanger | Messaging     | AOSP            |                                                                        | ✓         |
+| Messenger | Signal        | F-Droid         | [Repository](https://github.com/signalapp/Signal-Android)              |           | 
+| Messenger | Silence       | Aurora          | [Repository](https://f-droid.org/en/packages/org.smssecure.smssecure)  |           |  
+| Messenger | Messaging     | AOSP            |                                                                        | ✓         |
 | Camera    | Camera        | BSP             | **Mediatek**                                                           | ✓         | 
 | Mail      | Mail          | AOSP            | Until early Volla OS 11.1 of May 2022                                  | ✓         |
 | Mail      | K0            | F-Droid, Aurora | [Repository](https://github.com/thundernest/k-9)                       | ✓         |
@@ -14,7 +14,7 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Clock     | Clock         | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Clock)        | ✓         |
 | Launcher  | Volla         | -               |                                                                        | ✓         |
 | Contacts  | Contacts      | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Contacts)     | ✓         |
-| Galery    | Gallery       | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Gallery)      | ✓         |  
+| Gallery   | Gallery       | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Gallery)      | ✓         |  
 | Files     | File Manager  | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-File-Manager) | ✓         |
 | Calendar  | Calendar      | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Calendar)     | ✓         |
 | Calender  | DAVx          | F-Droid, Aurora | [Repository](https://gitlab.com/bitfireAT/davx5-ose)                   | ✓         |
