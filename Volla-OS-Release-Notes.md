@@ -1,4 +1,25 @@
-# Volla OS 12.
+# Volla OS 12
+
+## 28. bis 30. November 
+
+- Android November security update
+- Completely redesigned Volla Boot Manager (Volla Phone 22, Volla Phone X23)
+  - Simplified installation of another operating system for multi boot
+  - After automized setup of the sd card tap on "free space" and select operating system
+  - Optionaly you can decrease the size of the partition for the operating system to add another one or external storage later
+  - Support of Ubuntu Touch as a second operating system for both devices
+  - Fix for some previously not supported sd cards
+- Fix for colume control for hands free calls (Volla Phone 22)
+- Fix for main camera resolution (Volla Phone X23)
+- Fix for slow motion (Volla Phone X23)
+- Fix for battery drain (volla Phone X23)
+
+### Known issues
+
+- Speech to text is still pending. The feature is expected for December update.
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
 ## 29. Octiber (Volla Phone 22)
 
@@ -10,7 +31,7 @@
 
 - Speech-to-text not yet published
 
-## 28. October (Volla Phone X23) - PENDING
+## 28. October (Volla Phone X23) 
 
 - Android October security update 
 - Fix for not recognized SIMs by firmware update
