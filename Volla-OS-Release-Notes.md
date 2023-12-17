@@ -1,6 +1,6 @@
 # Volla OS 12
 
-## 16. Dezember beta (Volla Phone 22, Volla Phone X23)
+## 16. Dezember beta
 
 In progress …
 
