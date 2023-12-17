@@ -1,5 +1,14 @@
 # Volla OS 12
 
+## 16. Dezember beta (Volla Phone 22, Volla Phone X23)
+
+In progress …
+
+- Introduction of Volla Board beta for speech to text
+- Introduction of Volla Security Mode toggle in quick settings
+- Android December security update
+- Fix for long press of extra button (Volla Phone X23)
+
 ## 28. bis 30. November 
 
 - Android November security update
