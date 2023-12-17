@@ -1,6 +1,6 @@
 # Volla OS 12
 
-## 16. Dezember beta
+## 16. Dezember (beta)
 
 In progress …
 
