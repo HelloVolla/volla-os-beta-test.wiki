@@ -2,7 +2,7 @@
 
 ## 16. Dezember (beta)
 
-In progress …
+Available on Monday, 18 December
 
 - Introduction of Volla Board beta for speech to text
 - Introduction of Volla Security Mode toggle in quick settings
