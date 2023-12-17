@@ -9,6 +9,13 @@ In progress …
 - Android December security update
 - Fix for long press of extra button (Volla Phone X23)
 
+### Known issues
+
+- Missing VoWifi support
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+
 ## 28. bis 30. November 
 
 - Android November security update
