@@ -3,7 +3,6 @@
 ## 16. Dezember (beta)
 
 - Introduction of Volla Board beta for speech to text
-- Introduction of Volla Security Mode toggle in quick settings
 - Android December security update
 - APN Database update for LTE data connection
 - Fix for long press of extra button (Volla Phone X23)
