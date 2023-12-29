@@ -1,6 +1,6 @@
 # Volla OS 12
 
-## 16. Dezember (beta)
+## 30. Dezember 
 
 - Introduction of Volla Board beta for speech to text
 - Android December security update
