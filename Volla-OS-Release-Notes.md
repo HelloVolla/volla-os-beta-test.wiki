@@ -3,6 +3,12 @@
 ## 30. Dezember 
 
 - Introduction of Volla Board beta for speech to text
+  - Open system settings, systems, languages and input, display keboard
+  - Tap on list entry to manage display keyboards
+  - Activate Vollaboard
+  - If you tap in a textfield afterwards, for example in the springboard, you can select the voice input by tapping onf the mic button. 
+  - Tap on the gear button of the Vollaboard to setup speech recognition.
+  - Tap on the download button to select the language model for downloading and installation.
 - Android December security update
 - APN Database update for LTE data connection
 - Fix for long press of extra button (Volla Phone X23)
