@@ -1,5 +1,21 @@
 # Volla OS 12
 
+## 30. November
+
+- Re-introduction of quick settings toggle for security mode
+- Replacement of time server to the service of the German data center operator Hetzner
+- Updated APN data base for mobile data connection
+- Android January security update
+- Fix for torch light, that had a weak brightness after 2nd activation (Volla Phone X23)
+
+### Known issues
+
+- Missing VoWifi support
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Borken volume control for some calls (Volla Phone 22 and Volla Phone X23)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+
 ## 30. Dezember 
 
 - Introduction of Volla Board beta for speech to text
