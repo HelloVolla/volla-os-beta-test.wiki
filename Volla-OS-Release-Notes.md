@@ -1,6 +1,6 @@
 # Volla OS 12
 
-## 30. November
+## 30. January
 
 - Re-introduction of quick settings toggle for security mode
 - Replacement of time server to the service of the German data center operator Hetzner
@@ -12,7 +12,7 @@
 
 - Missing VoWifi support
 - Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
-- Borken volume control for some calls (Volla Phone 22 and Volla Phone X23)
+- Broken volume control for some phone calls with internal small speaker (Volla Phone 22 and Volla Phone X23)
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
