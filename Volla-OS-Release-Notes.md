@@ -1,5 +1,17 @@
 # Volla OS 12
 
+## 2. February
+
+- Re-Introduction of Vollaboard, that was missinf in the last release
+- Fix for volume control for calls (Volla Phone 22, Volla Phone X23)
+
+### Known issues
+
+- Missing VoWifi support
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+
 ## 30. January
 
 - Re-introduction of quick settings toggle for security mode
