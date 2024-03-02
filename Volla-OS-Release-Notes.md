@@ -1,5 +1,18 @@
 # Volla OS 12
 
+## 28. - 29. February
+
+- Introduction of Pico test to speech (TTS)
+- Fix for checkbox and textbox colors of the quick toggle of the securoty mode
+- Android February security update
+
+### Known issues
+
+- Missing VoWifi support
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+
 ## 2. February
 
 - Re-Introduction of Vollaboard, that was missinf in the last release
