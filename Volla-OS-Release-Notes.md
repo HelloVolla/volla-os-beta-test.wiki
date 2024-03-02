@@ -2,7 +2,7 @@
 
 ## 28. - 29. February
 
-- Introduction of Pico test to speech (TTS)
+- Introduction of Pico text to speech (TTS)
 - Fix for checkbox and textbox colors of the quick toggle of the securoty mode
 - Android February security update
 
