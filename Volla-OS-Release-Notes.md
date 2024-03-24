@@ -1,4 +1,34 @@
+# Volla OS 13
+
+## 23. March 2024 (beta)
+
+* Re-enables app network permissions
+* Per app betwork permission settings within security mode
+* Fixed conflict of permanent VPN and app network setting
+* Per app message permission
+* Separation of permission for location access and nearby devices
+* Clipboard with time limit
+* Neaby sharing
+* Better audio quality thanks to spatial sound
+* Per app lanaguage setting
+* Talk back for voice control of te crean reader for blind and visually impaired people
+
 # Volla OS 12
+
+## 23. March 2024 (beta)
+
+- Introduction of micoG toggle within security mode
+- Introduction of a pre-installed screen reader for blind an visually impaired people
+- Intrduction of Ethernet configuraion for a static IP
+- Introcution of remote control of security mode togle for authorized mobile device management
+- Android February security update
+
+### Known issues
+
+- Missing VoWifi support 
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
 ## 28. - 29. February
 
