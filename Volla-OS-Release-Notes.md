@@ -2,16 +2,16 @@
 
 ## 23. March 2024 (beta)
 
-* Re-enables app network permissions
+* Re-enables app network permission
 * Per app betwork permission settings within security mode
-* Fixed conflict of permanent VPN and app network setting
 * Per app message permission
+* Per app lanaguage setting
+* Pre-installed screen reader for blind an visually impaired people
 * Separation of permission for location access and nearby devices
 * Clipboard with time limit
 * Neaby sharing
 * Better audio quality thanks to spatial sound
-* Per app lanaguage setting
-* Talk back for voice control of te crean reader for blind and visually impaired people
+* Fixed conflict of permanent VPN and app network setting
 
 # Volla OS 12
 
@@ -20,7 +20,6 @@
 - Introduction of micoG toggle within security mode
 - Introduction of a pre-installed screen reader for blind an visually impaired people
 - Intrduction of Ethernet configuraion for a static IP
-- Introcution of remote control of security mode togle for authorized mobile device management
 - Android February security update
 
 ### Known issues
