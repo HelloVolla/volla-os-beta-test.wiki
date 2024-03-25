@@ -1,17 +1,36 @@
-# Volla OS 13
+# Volla OS 13 
 
 ## 23. March 2024 (beta)
 
-* Re-enables app network permission
-* Per app betwork permission settings within security mode
-* Per app message permission
-* Per app lanaguage setting
-* Pre-installed screen reader for blind an visually impaired people
-* Separation of permission for location access and nearby devices
-* Clipboard with time limit
-* Neaby sharing
-* Better audio quality thanks to spatial sound
-* Fixed conflict of permanent VPN and app network setting
+System has been Upgraded to all-new Android 13, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience!
+
+### Enhancement
+- Integrates the Performance & Battery Optimization offered by Android 13.
+- System Updater has Local Upgrade option now
+- Updated System apps and enhanced overall stability
+- Pre-installed screen reader for blind an visually impaired people
+- Neaby sharing
+- Better audio quality thanks to spatial sound
+
+### Security & Privacy
+- Updated Security Patch to March 2024
+- Re-enables app network permission
+- Per app betwork permission settings within security mode
+- Per app notification permission
+- Per app lanaguage setting
+- Runtime permission for notifications
+- Separation of permission for location access and nearby devices
+- Clipboard with time limit
+- Hiding sensitive content from clipboard is possible now
+- Granular media permissions with separate permissions for apps to request access to different types of media, instead of the READ_EXTERNAL_STORAGE permission.
+- Photo picker allows users to select media files without granting access to their entire media library
+- Updated APN Configurations from latest mtk release
+- Upstream MediaTek specific security and feature Patches
+
+### Bug fixes
+- Improved Security Mode
+- Updated Volla Boot Manager
+- Fixed conflict of permanent VPN and app network setting
 
 # Volla OS 12
 
