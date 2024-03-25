@@ -2,7 +2,7 @@
 
 ## 23. March 2024 (beta)
 
-System has been Upgraded to all-new Android 13, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience! For technical reasons this release is only available for Volla Phone 22, Volla Phhone X23 and Volla Phone X23E. However we will continue to introduce Volla specific innovations also for updates of Volla Phone of first generation and Volla Phone X.
+System has been Upgraded to all-new Android 13, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience! For technical reasons this release is only available for Volla Phone 22, Volla Phhone X23 and Volla Phone X23E. However we will continue to also introduce Volla OS specific innovations for updates of Volla Phone of first generation and Volla Phone X.
 
 ### Enhancement
 - Integrates the Performance & Battery Optimization offered by Android 13.
