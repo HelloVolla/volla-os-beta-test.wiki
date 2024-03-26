@@ -15,7 +15,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 ### Security & Privacy
 - Updated Security Patch to March 2024
 - Re-enables app network permission
-- Per app betwork permission settings within security mode
+- Per app network permission settings within security mode
 - Per app notification permission
 - Per app lanaguage setting
 - Runtime permission for notifications
@@ -38,7 +38,8 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 
 - Introduction of micoG toggle within security mode
 - Introduction of a pre-installed screen reader for blind an visually impaired people
-- Intrduction of Ethernet configuraion for a static IP
+- Introduction of Ethernet configuraion for a static IP
+- Introdzction of updated Volla Boot Manager for Volla Phone X
 - Android March security update
 
 ### Known issues
