@@ -49,7 +49,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
-## 28. - 29. February
+## 28. - 29. February 2024
 
 - Introduction of Pico text to speech (TTS)
 - Fix for checkbox and textbox colors of the quick toggle of the securoty mode
@@ -62,7 +62,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
-## 2. February
+## 2. February 2024
 
 - Re-Introduction of Vollaboard, that was missinf in the last release
 - Fix for volume control for calls (Volla Phone 22, Volla Phone X23)
@@ -74,7 +74,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
-## 30. January
+## 30. January 2024
 
 - Re-introduction of quick settings toggle for security mode
 - Replacement of time server to the service of the German data center operator Hetzner
@@ -90,7 +90,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
-## 30. Dezember 
+## 30. Dezember 2023
 
 - Introduction of Volla Board beta for speech to text
   - Open system settings, systems, languages and input, display keboard
@@ -110,7 +110,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
-## 28. bis 30. November 
+## 28. bis 30. November 2023
 
 - Android November security update
 - Completely redesigned Volla Boot Manager (Volla Phone 22, Volla Phone X23)
@@ -132,7 +132,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
 - Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
 
-## 29. Octiber (Volla Phone 22)
+## 29. Octiber 2023 (Volla Phone 22)
 
 - Android October security update 
 - Fix for wrong serial number
@@ -142,7 +142,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 
 - Speech-to-text not yet published
 
-## 28. October (Volla Phone X23) 
+## 28. October 2023 (Volla Phone X23) 
 
 - Android October security update 
 - Fix for not recognized SIMs by firmware update
@@ -152,7 +152,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 
 - Speech-to-text not yet published
 
-## 26. - 29. October (Volla Phone of 1st generation, Volla Phone X
+## 26. - 29. October 2023 (Volla Phone of 1st generation, Volla Phone X
 
 * Android October security update
 
