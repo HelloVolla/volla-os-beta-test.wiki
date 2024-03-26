@@ -39,7 +39,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Introduction of micoG toggle within security mode
 - Introduction of a pre-installed screen reader for blind an visually impaired people
 - Intrduction of Ethernet configuraion for a static IP
-- Android February security update
+- Android March security update
 
 ### Known issues
 
