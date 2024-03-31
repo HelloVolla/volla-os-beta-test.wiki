@@ -28,9 +28,14 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Upstream MediaTek specific security and feature Patches
 
 ### Bug fixes
+
 - Improved Security Mode
 - Updated Volla Boot Manager
 - Fixed conflict of permanent VPN and app network setting
+
+### Known Issues
+
+- Missing VoWifi support
 
 # Volla OS 12
 
