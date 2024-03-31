@@ -38,7 +38,6 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 
 - Introduction of micoG toggle within security mode
 - Introduction of a pre-installed screen reader for blind an visually impaired people
-- Introduction of Ethernet configuraion for a static IP
 - Introdzction of updated Volla Boot Manager for Volla Phone X
 - Android March security update
 
