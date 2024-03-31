@@ -14,6 +14,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 
 ### Security & Privacy
 - Updated Security Patch to March 2024
+- Update and automatic update funktion for security mode templates
 - Re-enables app network permission
 - Per app network permission settings within security mode
 - Per app notification permission
@@ -28,13 +29,11 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Upstream MediaTek specific security and feature Patches
 
 ### Bug fixes
-
 - Improved Security Mode
 - Updated Volla Boot Manager
 - Fixed conflict of permanent VPN and app network setting
 
 ### Known Issues
-
 - Missing VoWifi support
 
 # Volla OS 12
@@ -45,6 +44,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Introduction of a pre-installed screen reader for blind an visually impaired people
 - Introdzction of updated Volla Boot Manager for Volla Phone X
 - Android March security update
+- Update and automatic update funktion for security mode templates
 
 ### Known issues
 
