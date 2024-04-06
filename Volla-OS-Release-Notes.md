@@ -4,6 +4,8 @@
 
 System has been Upgraded to all-new Android 13, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience! For technical reasons this release is only available for Volla Phone 22, Volla Phhone X23 and Volla Phone X23E. However we will continue to also introduce Volla OS specific innovations for updates of Volla Phone of first generation and Volla Phone X.
 
+Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if you don't use contact synchronization with the sync app or any other app. See the note for known issu
+
 ### Enhancement
 - Integrates the Performance & Battery Optimization offered by Android 13.
 - System Updater has Local Upgrade option now
@@ -34,6 +36,7 @@ System has been Upgraded to all-new Android 13, with more features, security & p
 - Fixed conflict of permanent VPN and app network setting
 
 ### Known Issues
+- Contact in system contact data base will be lost because of new data base scheme. 
 - Missing VoWifi support
 
 # Volla OS 12
