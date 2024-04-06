@@ -17,6 +17,7 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 ### Security & Privacy
 - Updated Security Patch to March 2024
 - Update and automatic update funktion for security mode templates
+- Introducing microG toggle for quick settings
 - Re-enables app network permission
 - Per app network permission settings within security mode
 - Per app notification permission
