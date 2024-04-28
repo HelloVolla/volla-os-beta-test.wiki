@@ -1,6 +1,17 @@
 # Volla OS 13 
 
-## 23. March 2024 (beta)
+## 28. April 2924 (beta)
+
+- Reintroduction of VoLTE status bar icon
+- Fix for contact database incompatibility
+- Fix of eUICC app for eSIM management, that closed unexpeted in some cases
+- Fix that keeps deactivated SIM in the same state after reboot
+- Android April security update
+
+### Known Issues
+- Missing VoWifi support
+
+## 23. March 2024
 
 System has been Upgraded to all-new Android 13, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience! For technical reasons this release is only available for Volla Phone 22, Volla Phhone X23 and Volla Phone X23E. However we will continue to also introduce Volla OS specific innovations for updates of Volla Phone of first generation and Volla Phone X.
 
@@ -42,11 +53,23 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 # Volla OS 12
 
-## 23. March 2024 (beta)
+## 28. April 2024 (beta)
+
+- Introduction of micoG toggle in Android quick settings
+- Android April security update
+
+### Known issues
+
+- Missing VoWifi support 
+- Missing audio I/O for phone calls with USB-C headset (Volla Phomme of 1st generation)
+- Broken Ethernet internet connection (Volla Phone of 1st generation, Volla Phone X)
+- Broken Miracast streaming (Volla Phone of 1st generation, Volla Phone X)
+
+## 23. March 2024
 
 - Introduction of micoG toggle within security mode
 - Introduction of a pre-installed screen reader for blind an visually impaired people
-- Introdzction of updated Volla Boot Manager for Volla Phone X
+- Introduction of updated Volla Boot Manager for Volla Phone X
 - Android March security update
 - Update and automatic update funktion for security mode templates
 
