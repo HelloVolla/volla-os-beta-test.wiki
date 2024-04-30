@@ -57,6 +57,8 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 - Introduction of micoG toggle in Android quick settings
 - Android April security update
+- Unpdated MediaTek vendor blobs, binaries & firmware from latest mtk release for MT6763
+- Updated modem from latest mtk release for mt6763.
 
 ### Known issues
 
