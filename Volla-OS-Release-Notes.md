@@ -1,6 +1,6 @@
 # Volla OS 13 
 
-## 28. April 2924 (beta)
+## 28. April 2024 (beta)
 
 - Reintroduction of VoLTE status bar icon
 - Fix for contact database incompatibility
