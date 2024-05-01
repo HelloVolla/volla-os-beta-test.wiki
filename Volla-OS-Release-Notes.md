@@ -1,6 +1,6 @@
 # Volla OS 13 
 
-## 28. April 2024 (beta)
+## 30. April 2024
 
 - Reintroduction of VoLTE status bar icon
 - Fix for contact database incompatibility
@@ -53,7 +53,7 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 # Volla OS 12
 
-## 28. April 2024 (beta)
+## 28. April 2024
 
 - Introduction of micoG toggle in Android quick settings
 - Android April security update
