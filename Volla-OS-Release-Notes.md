@@ -1,5 +1,15 @@
 # Volla OS 13 
 
+## 20. Mai 2024
+
+- Introduction of private and secure Face Unlock
+- Introduction of statusbar icons for VoLTE and VoWiFi 
+- Switched to FOSSIFY system apps as a fork of previous apps to ensure maintenance and imrpovments
+- Fixed Voice Over WiFi 
+- Fixed device name in system setting for Volla Phone X23E
+- Android April Security Patch
+- Updated MediaTek frameworks from latest codebase release 
+
 ## 3. Mai 2024
 
 - Fix for missing FM Radio app
@@ -56,6 +66,14 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 - Missing VoWifi support
 
 # Volla OS 12
+
+## 20. May 2024
+
+- Introduction if Voice over WiFi support. This feature is only working on some carriers.
+- Switched to FOSSIFY system apps as a fork of previous apps to ensure maintenance and imrpovments
+- Android April 2024 Security Patch
+- Updated MediaTek Frameworks from latest firmware release for MT6763 
+- Update APN Configs from VollaOS 13 to VollaOS 12
 
 ## 28. April 2024
 
