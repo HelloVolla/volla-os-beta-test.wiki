@@ -1,6 +1,6 @@
 # Volla OS 13 
 
-## 20. Mai 2024
+## 29. Mai 2024
 
 - Introduction of private and secure Face Unlock
 - Introduction of statusbar icons for VoLTE and VoWiFi 
@@ -67,7 +67,7 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 # Volla OS 12
 
-## 20. May 2024
+## 26. May 2024
 
 - Introduction if Voice over WiFi support. This feature is only working on some carriers.
 - Switched to FOSSIFY system apps as a fork of previous apps to ensure maintenance and imrpovments
