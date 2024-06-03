@@ -67,7 +67,7 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 - Contact in system contact data base will be lost because of new data base scheme. 
 - Missing VoWifi support
 
-# <span id="vos12">Volla OS 12</id>
+<h1 id="vos12">Volla OS 12</h1>
 
 ## 26. May 2024
 
