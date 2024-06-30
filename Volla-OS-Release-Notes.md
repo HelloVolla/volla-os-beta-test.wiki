@@ -2,6 +2,16 @@
 
 Volla OS 13 is available for Volla Phone 22, Volla Phone X23 and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 29 June 2024
+
+- Introducing Volla GameSpace added. It can be activated from Settings, Apps and Volla GameSpace. It enhances Gaming Performance and makes heavy games run smoothly
+- Fix for two CPU cores that are permanently 100% utilized when security mode is activated
+- Fix for wrong link for information about face recognition setup
+- Improved the GPU Performance on Volla Phone X23 and X23E (Fix of Mtk DVFS)
+- Updated Firmware & MediaTek Drivers to Android 13 MediaTek codebase release
+- Updated the system apps to latest releases
+- Android June Security Patch
+
 ## 29. Mai 2024
 
 - Introduction of private and secure Face Unlock
@@ -69,7 +79,14 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 <h1 id="vos12">Volla OS 12</h1>
 
-## 26. May 2024
+## 29 June 2024
+
+- Fix for two CPU cores that are permanently 100% utilized when security mode is activated.  
+- Fix for wrong link for information about face recognition setup
+- Updated System Apps to latest
+- Android June 2024 Security Patch
+
+## 26 May 2024
 
 - Introduction if Voice over WiFi support. This feature is only working on some carriers.
 - Switched to FOSSIFY system apps as a fork of previous apps to ensure maintenance and imrpovments
