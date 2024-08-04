@@ -2,6 +2,12 @@
 
 Volla OS 13 is available for Volla Phone 22, Volla Phone X23 and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 31 July 2024
+
+- Introducing fall back service for internet connectifity check
+- Fix for statuic IP configuration for ethernet
+- Android July security patch
+
 ## 29 June 2024
 
 - Introducing Volla GameSpace added. It can be activated from Settings, Apps and Volla GameSpace. It enhances Gaming Performance and makes heavy games run smoothly
