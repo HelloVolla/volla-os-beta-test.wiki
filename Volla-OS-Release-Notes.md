@@ -85,6 +85,12 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 <h1 id="vos12">Volla OS 12</h1>
 
+## 8 August 2024
+
+- Introducing Volla GameSpace. It can be activated from Settings, Apps and Volla GameSpace. It enhances Gaming Performance and makes heavy games run smoothly
+- Introducing fall back service for internet connectifity check
+- Android July security patch
+
 ## 29 June 2024
 
 - Fix for two CPU cores that are permanently 100% utilized when security mode is activated.  
