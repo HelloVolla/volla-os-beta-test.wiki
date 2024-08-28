@@ -2,6 +2,12 @@
 
 Volla OS 13 is available for Volla Phone 22, Volla Phone X23 and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 25 August 2024
+
+- Fix for not properly saved updated domain list of security mode settings
+- Fix for missing battery icon
+- Android August security patch
+
 ## 31 July 2024
 
 - Introducing fall back service for internet connectifity check
@@ -84,6 +90,12 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 - Missing VoWifi support
 
 <h1 id="vos12">Volla OS 12</h1>
+
+## 25 August 2024
+
+- Fix for not properly saved updated domain list of security mode settings
+- Fix for missing battery icon
+- Android August security patch
 
 ## 8 August 2024
 
