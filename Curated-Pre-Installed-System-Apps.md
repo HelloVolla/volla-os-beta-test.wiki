@@ -11,11 +11,12 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Mail      | Mail          | AOSP            | Until early Volla OS 11.1 of May 2022                                  | ✓         |
 | Mail      | K9            | F-Droid, Aurora | [Repository](https://github.com/thundernest/k-9)                       | ✓         |
 | Settings  | Settings      | AOSP            |                                                                        | ✓         |
-| Clock     | Clock         | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Clock)        | ✓         |
-| Launcher  | Volla         | -               |                                                                        | ✓         |
-| Contacts  | Contacts      | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Contacts)     | ✓         |
-| Gallery   | Gallery       | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Gallery)      | ✓         |  
-| Files     | File Manager  | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-File-Manager) | ✓         |
+| Clock     | Clock         | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Clock)                      | ✓         |
+| Launcher  | Volla         |                 | [Repository](https://github.com/HelloVolla/android-launcher-qt)        | ✓         |
+| Contacts  | Contacts      | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Contacts)                   | ✓         |
+| Gallery   | Gallery       | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Gallery)                    | ✓         |  
+| Files     | File Manager  | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/File-Manager)               | ✓         |
+| Calendar  | Calendar      | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Calendar), on Quintus and Tablet | ✓         |
 | Calendar  | Calendar      | F-Droid, Aurora | [Repository](https://github.com/SimpleMobileTools/Simple-Calendar)     | ✓         |
 | Calender  | DAVx          | F-Droid, Aurora | [Repository](https://gitlab.com/bitfireAT/davx5-ose)                   | ✓         |
 | Browser   | Fennec        | F-Droid, Aurora | [Repository](https://github.com/mozilla-mobile/focus-android)          | ✓         |
