@@ -12,6 +12,7 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Mail      | K9            | F-Droid, Aurora | [Repository](https://github.com/thundernest/k-9)                       | ✓         |
 | Settings  | Settings      | AOSP            |                                                                        | ✓         |
 | Clock     | Clock         | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Clock)                      | ✓         |
+| Launcher  | Trebuchet     | AOSP            |                                                                        | ✓         |
 | Launcher  | Volla         |                 | [Repository](https://github.com/HelloVolla/android-launcher-qt)        | ✓         |
 | Contacts  | Contacts      | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Contacts)                   | ✓         |
 | Gallery   | Gallery       | F-Droid, Aurora | [Repository](https://github.com/FossifyOrg/Gallery)                    | ✓         |  
