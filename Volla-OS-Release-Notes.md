@@ -2,6 +2,14 @@
 
 Volla OS 13 is available for Volla Phone 22, Volla Phone X23 and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 25 - 29 September 2024
+
+- Fix to activate wifi tethering if security mode is enabled
+- Fix to prevent another user account from activating the security mode that can no longer be deactivated by the main account.
+- Fix to prevent users from blocking system settings via the security mode, causing the device to no longer start up.
+- Updated the system apps to latest releases
+- Android September Security Patch
+
 ## 25 August 2024
 
 - Fix for not properly saved updated domain list of security mode settings
@@ -90,6 +98,14 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 - Missing VoWifi support
 
 <h1 id="vos12">Volla OS 12</h1>
+
+## 25 September 2024
+
+- Fix to activate wifi tethering if security mode is enabled
+- Fix to prevent another user account from activating the security mode that can no longer be deactivated by the main account.
+- Fix to prevent users from blocking system settings via the security mode, causing the device to no longer start up.
+- Updated the system apps to latest releases
+- Android September Security Patch
 
 ## 25 August 2024
 
