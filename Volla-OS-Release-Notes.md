@@ -2,6 +2,12 @@
 
 Volla OS 13 is available for Volla Phone 22, Volla Phone X23 and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 4  - 5 November 2024 - soon for Volla Phone 22
+
+- Introducing reverse order of camera modes, so that high-resolution mode is now applied immediately after switching from the front camera to the rear cam
+- Updated the system apps to latest releases
+- Android October Security Patch
+
 ## 25 - 29 September 2024
 
 - Fix to activate wifi tethering if security mode is enabled
@@ -98,6 +104,11 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 - Missing VoWifi support
 
 <h1 id="vos12">Volla OS 12</h1>
+
+## 4 November 2024
+
+- Updated the system apps to latest releases
+- Android October Security Patch
 
 ## 25 September 2024
 
