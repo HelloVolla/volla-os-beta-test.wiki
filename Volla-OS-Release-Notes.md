@@ -1,8 +1,33 @@
+# Volla OS 14
+
+Volla OS 14 is available for Volla Phone 22, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>. Volla OS 14 for Volla Phone X23 is not yet published because of an issue with the multi boot feature. 
+
+## 24 November 2024
+
+* Further customization of the lock screen, including the addition of shortcuts such as flashlight or camera.
+* Optional visual notifications by briefly activating the display or LEDs.
+* Easy sharing of texts and images between apps using a drag-and-drop gesture
+* Separate volume controls for notifications and ringtones
+* Optional notification for a request from apps to access location information
+* Emergency text message and alarm function by pressing the power button multiple times
+* Support for cloud media apps for storing and sharing photos and videos
+* Health Connect for local storage of health and fitness data
+* Advanced privacy and security settings with security check
+* Restrict access to photos and videos to selected storage locations
+* Android security update for November 2024
+
+### Known issues
+
+* If face regocnition is enabled, the camera can be blocked. As a workaround please reboot the device.
+* Ethernet is not yet supported by Volla Phone Quintus
+* Multi Boot is not yet supported by Volla Phone Quintus
+* The left button for two button system navigation shopws the wrong icon
+
 # Volla OS 13 
 
-Volla OS 13 is available for Volla Phone 22, Volla Phone X23 and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
+Volla OS 13 is available for Volla Phone 22 and Volla Phone X23. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
-## 4  - 5 November 2024 - soon for Volla Phone 22
+## 4  - 5 November 2024
 
 - Introducing reverse order of camera modes, so that high-resolution mode is now applied immediately after switching from the front camera to the rear cam
 - Updated the system apps to latest releases
