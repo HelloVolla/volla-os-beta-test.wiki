@@ -2,7 +2,17 @@
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>. Volla OS 14 for Volla Phone X23 is not yet published because of an issue with the multi boot feature. 
 
-## 03. - 05. Januar 2025
+## 28. January 2025
+
+* Fix for unexpected reboots on Volla Phone X23
+* Fix for failed PIN entry on the lock screen on some Volla Phone 22 after update to Volla OS 14
+* Fix for missing notification light on Volla Phone 22
+* Fix for microG signature handling for some apps that require Google Play Services
+* Fix for missing system navigtation options on Volla Tablet
+* Updated system apps including Volla app
+* Android security update for Dezember 2024
+
+## 03. - 05. January 2025
 
 * Introducing Volla Phone X23 support
 * Fix of wrong icon in two button navigation bar
