@@ -1,6 +1,6 @@
 # Volla OS 14
 
-Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>. Volla OS 14 for Volla Phone X23 is not yet published because of an issue with the multi boot feature. 
+Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
 ## 27 March - 4 April
 
