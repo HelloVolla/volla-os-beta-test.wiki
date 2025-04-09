@@ -8,11 +8,13 @@ Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 * Introducing charging battery icon for status bar on Volla Tablet 
 * Improved speaker calibration on Volla Tablet
 * Improved stability of LTE connection status
+* Improved eSim installation and stability 
 * Renaming EUICC app into eSIM Manager on Volla Phone X23
 * Fix for generic meta data on some Volla Tablets
 * Fix for wrong displayed battery capacaity values in mAh. Please note, that you need to recharge the device some times, until the dynmically calculated values are updated correctly.
 * Fix for missing default rint tone for SIM card 2
 * Updated system apps including Volla app
+* Updated MediaTek framework from latest MTK security upstream
 * Android security update for March 2025
 
 ## 27 February - 2 March
