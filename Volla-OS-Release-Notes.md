@@ -1,8 +1,21 @@
 # Volla OS 14
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
+ 
+## 10 Mai 2025 (Volla Phone Quintus is pending)
 
-## 27 March - 4 April
+* Introducing multi boot for Volla Phone Quintus (pending)
+* Introducing cling app support. Cloned apps are not shown yet in the Volla launcher.
+* Introducing launcher app toggle in setup wizard
+* Introducing swipe gesture support for keyboard
+* Introducing swipe gesture for screenshot
+* Removing Fossify phone app
+* Fix for cellular nextwork issues of Volla Phone Quintus (pending)
+* Fix for typos in sezup wizard
+* Updated system apps including Volla app
+* Android security update for April 2025
+
+## 27 March - 4 April 2025
 
 * Introducing charging control settings on Volla Tablet
 * Introducing charging battery icon for status bar on Volla Tablet 
@@ -17,7 +30,7 @@ Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 * Updated MediaTek framework from latest MTK security upstream
 * Android security update for March 2025
 
-## 27 February - 2 March
+## 27 February - 2 March 2025
 
 * Fix for failed sharing of photos and videos in messenger apps
 * Fix for failed screen recording with quick settings button
