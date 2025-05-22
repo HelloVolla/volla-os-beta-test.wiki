@@ -17,7 +17,7 @@ Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 ### Nown Issues
 
-* Volla Phone Quintus with new camera component, which have been shipped since April, need a firmware update for fully working camera and torchlight. 
+* Not fully working camera and torchling of Volla Phone Quintus with a new camera component, which have been shipped since April. We will privide a fix with a system update for these devices.
 
 ## 27 March - 4 April 2025
 
