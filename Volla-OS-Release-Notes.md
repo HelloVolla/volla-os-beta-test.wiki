@@ -2,9 +2,9 @@
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
  
-## 10 Mai 2025 (Volla Phone Quintus is pending)
+## 10 - 21 Mai 2025 (Volla Phone Quintus is pending)
 
-* Introducing multi boot for Volla Phone Quintus (pending)
+* Introducing multi boot for Volla Phone Quintus
 * Introducing cling app support. Cloned apps are not shown yet in the Volla launcher.
 * Introducing launcher app toggle in setup wizard
 * Introducing swipe gesture support for keyboard
@@ -14,6 +14,10 @@ Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 * Fix for typos in sezup wizard
 * Updated system apps including Volla app
 * Android security update for April 2025
+
+### Nown Issues
+
+* Volla Phone Quintus with new camera component, which have been shipped since April, need a firmware update for fully working camera and torchlight. 
 
 ## 27 March - 4 April 2025
 
