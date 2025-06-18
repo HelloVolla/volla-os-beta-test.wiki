@@ -2,7 +2,21 @@
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
  
-## 10 - 21 Mai 2025 (Volla Phone Quintus is pending)
+## 9 - 18 June 2025 (Volla Tablet pending)
+
+* Introducing normal boot option maintenance mode to skip multi boot menu
+* Fix of missing wide angle mode of rear cam and torch light of recently produced Volla Phone Quints
+* Updated system apps including Volla app
+* Android security update for Mai 2025 (Volla Phone 22)
+* Android security update for June 2025 (Volla Phon3 X23, Volla Phone Quintus)
+
+### Known issues
+
+* Ubuntu Touch can't be removed completely in Volla Boot Manager
+* Ubuntu Touch as a second OS is missing speaker audio output 
+* Face recognition setup fails on Volla Tablet
+
+## 10 - 21 Mai 2025
 
 * Introducing multi boot for Volla Phone Quintus
 * Introducing cling app support. Cloned apps are not shown yet in the Volla launcher.
