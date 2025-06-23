@@ -2,7 +2,7 @@
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
  
-## 9 - 18 June 2025 (Volla Tablet pending)
+## 9 - 18 June 2025
 
 * Introducing normal boot option maintenance mode to skip multi boot menu
 * Fix of missing wide angle mode of rear cam and torch light of recently produced Volla Phone Quints
