@@ -205,6 +205,13 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 <h1 id="vos12">Volla OS 12</h1>
 
+## 26 June 2025
+
+- Introducing Volla Messages Public Beta
+- Updated MicroG to latest version, that fixes some bugs and security issues
+- Updated all system apps to latest release
+- Android Security Patch Updated to March 2025
+
 ## 4 November 2024
 
 - Updated the system apps to latest releases
