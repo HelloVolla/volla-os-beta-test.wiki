@@ -2,9 +2,18 @@
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 23 July 2025 (Volla Phone Quintus and Volla Tablet pending)
+
+* Removed camera click sound as requested freuqntly by users 
+* Fix for blocked Revolut app
+* Fix for wrong battery capacity in mAh
+* Replaced F-Droid repository für microG
+* Updated system apps and services
+* Android security update for July 2025
+
 ## 2 July 2025 (Volla Phone Quintus)
 
-* Fix & improvements to rear camera AF (auto focus) for wide angle sensor
+* Hot fix & improvements to rear camera AF (auto focus) for wide angle sensor
 * Removed Google account hint in system reset options
 * Updated system apps and services
 
