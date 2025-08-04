@@ -2,11 +2,13 @@
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
-## 23 July 2025 (Volla Phone Quintus and Volla Tablet pending)
+## 23 - 31 July 2025 (Volla Tablet pending)
 
 * Removed camera click sound as requested freuqntly by users 
+* Introducing min and max disc space for installing a further OS with the multi boot manager 
 * Fix for blocked Revolut app
 * Fix for wrong battery capacity in mAh
+* Fix for camera, that is sometimes blocked if face recognition is activated (Volla Phone Quintus)
 * Replaced F-Droid repository für microG
 * Updated system apps and services
 * Android security update for July 2025
