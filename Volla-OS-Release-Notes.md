@@ -1,6 +1,24 @@
+# Volla OS 15
+
+Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
+
+## 9 - 10 September 2025
+
+* Multi boot for Volla Tablet
+* Volla Cloud background service in system settings for testing of the pre-release of Volla Messages Lite app
+* Szpport of Google Play Integrity security level 1
+* Confidential space for private apps and additional security level
+* Defining modes like sleep time, non disturbng mode with matching personal system seetings 
+* Torch light and cam button on lock screen
+* Split screen for to apps on one screen, perfect for productivity on the Volla Tablet
+* Extended notification settings in particular reducing high frequent notifications of the same app
+* Option to archive apps, that keeps user data and removes the app for later reinstallation. A perfect way to save storage
+* Webcam mode for USB connection witz Mac or PC
+* Fix for blocked camera app, if face recognition is used
+
 # Volla OS 14
 
-Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
+Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. 
 
 ## 23 - 31 July 2025
 
