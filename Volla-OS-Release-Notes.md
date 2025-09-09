@@ -6,11 +6,12 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 * Multi boot for Volla Tablet
 * Volla Cloud background service in system settings for testing of the pre-release of Volla Messages Lite app
-* Szpport of Google Play Integrity security level 1
-* Confidential space for private apps and additional security level
-* Defining modes like sleep time, non disturbng mode with matching personal system seetings 
+* Support of Google Play Integrity security level 1
 * Torch light and cam button on lock screen
 * Split screen for to apps on one screen, perfect for productivity on the Volla Tablet
+* Redisigned settings app
+* Confidential space for private apps and additional security level
+* Defining modes like sleep time, non disturbng mode with matching personal system seetings 
 * Extended notification settings in particular reducing high frequent notifications of the same app
 * Option to archive apps, that keeps user data and removes the app for later reinstallation. A perfect way to save storage
 * Webcam mode for USB connection witz Mac or PC
