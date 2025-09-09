@@ -16,10 +16,6 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 * Webcam mode for USB connection witz Mac or PC
 * Fix for blocked camera app, if face recognition is used
 
-### Known issues
-
-* A previously configured multi-boot setup is no longer displayed.
-
 # Volla OS 14
 
 Volla OS 14 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. 
