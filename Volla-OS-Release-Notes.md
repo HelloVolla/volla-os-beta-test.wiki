@@ -4,18 +4,49 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 ## 9 - 10 September 2025
 
-* Multi boot for Volla Tablet
-* Volla Cloud background service in system settings for testing of the pre-release of Volla Messages Lite app
-* Support of Google Play Integrity security level 1
-* Torch light and cam button on lock screen
-* Split screen for to apps on one screen, perfect for productivity on the Volla Tablet
-* Redisigned settings app
-* Confidential space for private apps and additional security level
-* Defining modes like sleep time, non disturbng mode with matching personal system seetings 
-* Extended notification settings in particular reducing high frequent notifications of the same app
-* Option to archive apps, that keeps user data and removes the app for later reinstallation. A perfect way to save storage
-* Webcam mode for USB connection witz Mac or PC
-* Fix for blocked camera app, if face recognition is used
+- System has been Upgraded to all-new Android 15, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience!
+- Android 15 brings re-designed Settings homepage & some icons!
+
+### Security & Privacy
+
+- Updated Security Patch to August 2025
+- Android 15 brings stricter foreground service launch restrictions to reduce abuse by background apps.
+- Enhanced permission access visibility, allowing users to be notified when sensitive features (camera, mic, screen) are in use.
+- Strengthened resistance to credential theft with full Passkey integration and CredentialManager APIs.
+- Improved clipboard auto-clear and data redaction in notifications for privacy-sensitive apps.
+- Disabled background PendingIntent activity launches to minimize phishing and privilege escalation attacks.
+- Alot of other features
+
+### Enhancement
+- Volla Cloud background service in system settings for testing of the pre-release of Volla Messages Lite app
+- Play Integrity passes now "basic" attestation.
+- Split screen for to apps on one screen, perfect for productivity on the Volla Tablet
+- Confidential space for private apps and additional security level
+- Defining modes like sleep time, non disturbng mode with matching personal system seetings 
+- Extended notification settings in particular reducing high frequent notifications of the same app
+- Option to archive apps, that keeps user data and removes the app for later reinstallation. A perfect way to save storage
+- Webcam mode for USB connection witz Mac or PC
+- Customizable lockscreen shortcuts. Default bututons are torch light (left) and camera (right)
+- Integrates the Performance & Battery Optimization offered by Android 15.
+- Updated System apps and enhanced overall stability.
+- Some Improvements to VoWiFi carrierinf
+- Improved statusbar paddings/alignment
+
+### Volla Phone Quintus specific changes
+
+- More notifications icons will show on AOD (Always-on-DIsplay) screen now
+- Some display related improvements to extend the device display lifespan
+- Fix for blocked camera app, if face recognition is used
+
+### Volla Tablet specific changes
+
+- Taskbar can now be set as persistent on screen (for full desktop experience)
+- Floating & Free-form Windows 
+- Improvements to Multitasking & Split-screen
+
+### Known issues
+
+- Updating the Volla Phone Quintus may result in the multi-boot menu no longer appearing and the multi-boot manager no longer starting, unless the multi-boot function has been set up beforehand. A short term solution is a factory reset. 
 
 # Volla OS 14
 
