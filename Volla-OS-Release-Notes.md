@@ -37,6 +37,7 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 - More notifications icons will show on AOD (Always-on-DIsplay) screen now
 - Some display related improvements to extend the device display lifespan
 - Fix for blocked camera app, if face recognition is used
+- Fix for ability to switching to front cam in Telegram for instant video messages
 
 ### Volla Tablet specific changes
 
