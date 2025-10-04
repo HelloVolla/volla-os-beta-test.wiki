@@ -2,6 +2,18 @@
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 1 - 2 October
+
+* Intorducing multi boot feature on Volla Tablet
+* Re-introducing Game Space on all devices
+* Fix for activiating hotspot with while security mode is activated
+* Fix for preventing undercharged battery of Volla Tablet
+* Fox for broken charging mode on Volla Phone X23
+* Fix for black screen at start of Volla Phone Quintus
+* Fix for UI issue of security mode settings
+* Updated system apps and services
+* Android security update for September 2025
+
 ## 9 - 10 September 2025
 
 - System has been Upgraded to all-new Android 15, with more features, security & privacy fixes, Update Now to enjoy a refreshed experience!
