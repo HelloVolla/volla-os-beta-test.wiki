@@ -2,6 +2,18 @@
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 4 November - 11 November
+
+* Fix for Ubuntu Touch not booting as a second operating system on Volla Tablet
+* Fix for not applied maximum charging level on Volla Tablet
+* Fix for no listed apps in battery consumption statistic on Volla Tablet
+* Fix for charing mode animation on Volla Tablet
+* Fix for missing face unlock feature on Volla Tablet
+* Fix for eSIM manageer to deactivate and remove an eSIM profile on Volla Phone X23
+* Updated system apps and services
+* Android security update for October 2025
+
+
 ## 1 - 2 October
 
 * Intorducing multi boot feature on Volla Tablet
