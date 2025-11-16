@@ -4,7 +4,7 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 ## 4 November - 11 November 
 
-Volla Phoone 22, Volla Phone Quintus and Volla Tablet pending
+Volla Phoone 22 pending
 
 * Fix for Ubuntu Touch not booting as a second operating system on Volla Tablet
 * Fix for not applied maximum charging level on Volla Tablet
@@ -15,6 +15,9 @@ Volla Phoone 22, Volla Phone Quintus and Volla Tablet pending
 * Updated system apps and services
 * Android security update for October 2025
 
+### Known issues
+
+* Update for Volla Phone Quintus can break the multi boot setup with Ubuntu Touch.
 
 ## 1 - 2 October
 
