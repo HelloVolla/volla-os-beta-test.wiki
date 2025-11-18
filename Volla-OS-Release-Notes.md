@@ -18,6 +18,7 @@ Volla Phoone 22 pending
 ### Known issues
 
 * Update for Volla Phone Quintus can break the multi boot setup with Ubuntu Touch.
+* Installation of Ubuntu Touch as a second operating fails on Volla Phone 22
 
 ## 1 - 2 October
 
