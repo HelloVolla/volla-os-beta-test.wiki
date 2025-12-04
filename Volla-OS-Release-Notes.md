@@ -7,8 +7,11 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 Volla Phone Quintus and Volla Tablet pending
 
 * Fix for battery capacity information in system settings 
-* Updated system apps and services
-* Android security update for November 2025
+* Fix for reset options sometimes not working
+* Fix for fingerprint sensor indicator at wrong position
+* Fixes & Updates to system apps & services
+* November 2025 Security Patch
+* Updated APN Configurations for some Dutch Carriers
 
 ## 4 November - 11 November 
 
