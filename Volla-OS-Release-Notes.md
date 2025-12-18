@@ -9,7 +9,7 @@ Volla Tablet pending
 * Fix for battery capacity information in system settings 
 * Fix for reset options sometimes not working
 * Fix for fingerprint sensor indicator at wrong position
-* Fix for borken multi boot on Volla Phone Quintus
+* Fix for broken multi boot on Volla Phone Quintus
 * Fixes & Updates to system apps & services
 * November 2025 Security Patch
 * Updated APN Configurations for some Dutch Carriers
