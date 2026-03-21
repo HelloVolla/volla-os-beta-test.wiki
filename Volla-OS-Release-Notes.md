@@ -2,14 +2,21 @@
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
-## 24 January - 3 February
+## 19 March
 
-Volla Phone 22 and Volla Phone Quintus pending
+* Fix for removing and re-installing Ubuntu Touch as a second operating system on Volla Phone Quintus
+* Fix of not matching physcial and digital coordinates for pen operation on Volla Tablet 
+* Fix for partly hidden fingerprint sensor error message on Volla Phone Quintus
+* Fix for not intended microG activation after security mode deactivation
+* Updated system apps and services
+* Android security update for February 2026
+
+## 24 January - 3 February
 
 * Fix for installing Ubuntu Touch as second operating system 
 * Updated firmware for tablets with new display
 * Updated system apps and services
-* January 2026 Security Patch
+* Android security update for January 2026
 
 ### Known issues
 
