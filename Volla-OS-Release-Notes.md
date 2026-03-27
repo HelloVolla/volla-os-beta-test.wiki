@@ -351,6 +351,10 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 - Updated CarrierConfig Database from latest MediaTek codebase release (Improves network reliability)
 - Updated System Services to latest
 
+### Important note
+
+Please update your system apps in F-Droid. Because of limited space of the system partition, we can't include system app updates in the system update. Open F-Droid, swipe down to update the package information and tap on the button with the bell symbol to see the avialalbe update for your apps. Finally tap on the update button. 
+
 ## 26 June 2025
 
 - Introducing Volla Messages Public Beta
