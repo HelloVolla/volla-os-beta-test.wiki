@@ -338,6 +338,19 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 <h1 id="vos12">Volla OS 12</h1>
 
+## 19 March 2026
+
+- Introducing updated bootloader manager for VPX
+- Introducing Volla Cloud Service 
+- Introducing Volla Messages lite
+- Added Volla-Holochain F-Droid repositories
+- Migrated to newer Connectivity Check Server
+- Implemented performance optimizations for all system apps (faster navigation and less system load).
+- Security Patch is increased to December 2025 (AOSP dropped security patch maintenance for Android 12, Volla team backported security patch on our effort to increase device security)
+- Updated APN Database from latest Mediatek codebase release
+- Updated CarrierConfig Database from latest MediaTek codebase release (Improves network reliability)
+- Updated System Services to latest
+
 ## 26 June 2025
 
 - Introducing Volla Messages Public Beta
