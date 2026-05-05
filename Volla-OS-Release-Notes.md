@@ -2,6 +2,15 @@
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 28 - 30 April 
+
+Volla Tablet and Volla Phone Pliinius pending.
+
+* Fixed and set NTP server to Hetzner
+* Updated MicroG version to latest, which now supports Find my Device & Android Passkeys.
+* Updates to System Apps and Services
+* Android security update for April 2026
+
 ## 19 March
 
 * Fix for removing and re-installing Ubuntu Touch as a second operating system on Volla Phone Quintus
