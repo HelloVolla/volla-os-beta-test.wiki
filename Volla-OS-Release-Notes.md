@@ -2,9 +2,20 @@
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 26 May - 01 June
+
+Available for Volla Phone 22, Volla Phone X23 and Volla Phone Quintus. Volla Tablet und Volla Phone Plinius Pending
+
+* Introducing AI photo enhancement for cam app.
+* Introducing additional background images for Volla Phone Plinius matching the inlay colors of back shell
+* Fix of displayed battery capacity of Volla Phone Plinius.
+* Fix of German translation in setup wizard.
+* Updates to System Apps and Services.
+* Android security update for May 2026.
+
 ## 28 - 30 April 
 
-Volla Tablet and Volla Phone Pliinius pending.
+Available for Volla Phone 22, Volla Phone X23 and Volla Phone Quintus
 
 * Fixed and set NTP server to Hetzner
 * Updated MicroG version to latest, which now supports Find my Device & Android Passkeys.
