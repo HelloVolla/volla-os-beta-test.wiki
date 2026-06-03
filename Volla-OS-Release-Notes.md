@@ -4,7 +4,7 @@ Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 ## 26 May - 01 June
 
-Available for Volla Phone 22, Volla Phone X23 and Volla Phone Quintus. Volla Tablet und Volla Phone Plinius Pending
+Volla Tablet pending
 
 * Introducing AI photo enhancement for cam app.
 * Introducing additional background images, that are matching the inlay colors of Volla Phone Plinius back shell
