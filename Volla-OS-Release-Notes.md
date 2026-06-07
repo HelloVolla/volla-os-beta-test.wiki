@@ -2,6 +2,41 @@
 
 Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 26 June 
+
+### Highlights
+
+- Android 16 foundation - VollaOS has been upgraded to Android 16, delivering a refreshed experience with new features, stronger privacy protections, smoother animations, and improved overall performance.
+- Refreshed interface - A redesigned look inspired by Material Design 3 Expressive, featuring modern blur effects, dynamic colors, fluid animations, and redesigned system components.
+- Lock screen widgets - Glanceable information right at your fingertips.
+- Redesigned system surfaces - Updated Settings homepage, Quick Settings panel, notifications, and refreshed system icons for a cleaner, more expressive experience.
+- Blur and depth effects - Applied across the SystemUI for a modern, immersive appearance.
+- Improved responsiveness - Smoother transitions, refined haptics, and enhanced visual feedback throughout the system.
+
+### Security & Privacy
+
+- Android Security Patch updated to June 2026.
+- Brand new and Improved Security Mode.
+- Enhanced protection against malicious background activity launches and privilege-escalation attempts.
+- Improved permission transparency, with clearer indicators when the camera, microphone, or screen capture is in use.
+- Enhanced Passkey and Credential Manager integration for safer, easier sign-ins.
+- Strengthened app sandboxing and background process restrictions for improved security and battery efficiency.
+- Improved privacy protections for notifications, clipboard access, and sensitive app data.
+- Enhanced foreground service management to reduce misuse by background applications.
+- Additional hardening for phishing protection, authentication security, and credential safety.
+- Numerous further privacy and security improvements under the hood.
+
+### Enhancements
+
+- Integrates the latest Android 16 performance and battery optimizations.
+- Refined Material Design 3 Expressive UI with vibrant theming, a smoother motion system, and improved accessibility.
+- Modern blur-based visual effects across the launcher, notifications, and supported system interfaces.
+- Enhanced system stability, memory management, and thermal optimization.
+- Faster app launches, smoother scrolling, and improved overall fluidity.
+- Updated system applications and optimized background resource management.
+- Improved large-screen and multitasking experience, building on Android 16.
+- Various UI refinements, under-the-hood optimizations, and bug fixes.
+
 # Volla OS 15
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
