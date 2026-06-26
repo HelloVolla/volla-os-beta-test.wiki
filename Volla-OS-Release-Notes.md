@@ -6,36 +6,53 @@ Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 ### Highlights
 
-- Android 16 foundation - VollaOS has been upgraded to Android 16, delivering a refreshed experience with new features, stronger privacy protections, smoother animations, and improved overall performance.
-- Refreshed interface - A redesigned look inspired by Material Design 3 Expressive, featuring modern blur effects, dynamic colors, fluid animations, and redesigned system components.
-- Lock screen widgets - Glanceable information right at your fingertips.
-- Redesigned system surfaces - Updated Settings homepage, Quick Settings panel, notifications, and refreshed system icons for a cleaner, more expressive experience.
-- Blur and depth effects - Applied across the SystemUI for a modern, immersive appearance.
-- Improved responsiveness - Smoother transitions, refined haptics, and enhanced visual feedback throughout the system.
+* System has been upgraded to the all-new Android 16, bringing a refreshed experience with new features, stronger privacy protections, smoother animations & improved performance!
+* VollaOS 16 introduces a refreshed interface design inspired by Material Design 3 Expressive with modern blur effects, dynamic colors, fluid animations & redesigned system components.
+* Lockscreen widgets! Information at your fingertips
+* Brand New: About Phone Design for VollaOS!
+* Brand New: Feature: Volla Dynamic Island - A quick live notification feature which allows you to get information at your fingertips near your camera cutout.
+* Brand New: Security Mode - Revamped and Precise, with more features and volla firewall.
+* Brand New: Updater - Unique and Redesigned to match the aesthetics of Android 16 Material Design 3 Expressive.
+* Brand New: Re-designed Settings homepage, Quick Settings panel, notifications & updated system icons for a cleaner and more expressive experience.
+* New blur & depth effects across SystemUI for a modern and immersive appearance.
+Improved responsiveness with smoother transitions, refined haptics & enhanced visual feedback.
 
 ### Security & Privacy
 
-- Android Security Patch updated to June 2026.
-- Brand new and Improved Security Mode.
-- Enhanced protection against malicious background activity launches and privilege-escalation attempts.
-- Improved permission transparency, with clearer indicators when the camera, microphone, or screen capture is in use.
-- Enhanced Passkey and Credential Manager integration for safer, easier sign-ins.
-- Strengthened app sandboxing and background process restrictions for improved security and battery efficiency.
-- Improved privacy protections for notifications, clipboard access, and sensitive app data.
-- Enhanced foreground service management to reduce misuse by background applications.
-- Additional hardening for phishing protection, authentication security, and credential safety.
-- Numerous further privacy and security improvements under the hood.
+* Updated Android Security Patch to June 2026.
+* Android 16 brings enhanced protection against malicious background activity launches and privilege escalation attempts.
+* Improved permission transparency with clearer indicators when camera, microphone or screen capture access is active.
+* Enhanced Passkey & Credential Manager integration for safer and easier sign-ins.
+* Strengthened app sandboxing and background process restrictions for improved security and battery efficiency.
+* Improved privacy protection for notifications, clipboard access & sensitive app data.
+* Enhanced foreground service management to reduce abuse by background applications.
+* Additional hardening for phishing protection, authentication security & credential safety.
+* Alot of other privacy & security improvements.
 
 ### Enhancements
 
-- Integrates the latest Android 16 performance and battery optimizations.
-- Refined Material Design 3 Expressive UI with vibrant theming, a smoother motion system, and improved accessibility.
-- Modern blur-based visual effects across the launcher, notifications, and supported system interfaces.
-- Enhanced system stability, memory management, and thermal optimization.
-- Faster app launches, smoother scrolling, and improved overall fluidity.
-- Updated system applications and optimized background resource management.
-- Improved large-screen and multitasking experience, building on Android 16.
-- Various UI refinements, under-the-hood optimizations, and bug fixes.
+* Integrates the latest Android 16 Performance & Battery Optimizations.
+* Refined Material Design 3 Expressive UI with vibrant theming, smoother motion system & improved accessibility.
+* Improvements to security and performance implemented.
+* Improved and Updated GameSpace, with alot of fixes and improvements to make your gaming experience better. Removed the frame limits from games, so that games run at highest fps.
+* Fixed the CPU overhead on older kernels, reduces system load and heating and enhances performance.
+* Integrated Volla AI Camera app for all devices on VOS 16.
+* Improved network connectivity (VoLTE/VoWiFi in roaming) for all carriers, * this feature depends on carrier.
+* More control over network in Settings, You can now select 2G Only/ 3G Only/4G Only/5G Only to force specific network technology you need, right from settings.
+* Improvements to 5G SA (Stand Alone) Network in supported devices, improves the signal strength on 5G SA, When you are connected over 5G SA, The statusbar will display 5Gsa.
+* Enabled the notification themed icon and implemented some visual changes in notification shade when no notification is displayed.
+* Fixed the bug, When swipe-to-screenshot crashed the device.
+* Fixed the issue when Volla Launcher crashed on some devices.
+* Fixed the issue of spotlight not working properly on VPX23 VOS16.
+* If you use AOSP Launcher, A New multiuser widget is added, allowing you to quickly switch between user profiles.
+* Added modern blur-based visual effects across launcher, notifications & supported system interfaces.
+* Enhanced system stability, memory management & thermal optimization.
+* Improved app launch speed, scrolling smoothness & overall fluidity.
+* Updated system applications and optimized background resource management.
+* Better large-screen & multitasking experience improvements from Android 16.
+* Various UI polishing, under-the-hood optimizations & bug fixes.
+* Updates to system apps, services, kernel and kernel modules.
+* Volla Phone Quintus: VOS16 for VPQ brings all the VOS16 features, but it also includes a major kernel update, the kernel has been upgraded from 4.19 to kernel-6.6. (this improves your device's security, performance, updated drivers/firmware and other improvements) • This update also updates modem firmware and other related firmware partitions to latest mediatek codebase release.
 
 # Volla OS 15
 
