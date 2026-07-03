@@ -8,7 +8,7 @@ Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintu
 
 * System has been upgraded to the all-new Android 16, bringing a refreshed experience with new features, stronger privacy protections, smoother animations & improved performance!
 * VollaOS 16 introduces a refreshed interface design inspired by Material Design 3 Expressive with modern blur effects, dynamic colors, fluid animations & redesigned system components.
-* Lockscreen widgets! Information at your fingertips
+* Lock screen widgets! Information at your fingertips
 * Brand New: About Phone Design for VollaOS!
 * Brand New: Feature: Volla Dynamic Island - A quick live notification feature which allows you to get information at your fingertips near your camera cutout.
 * Brand New: Security Mode - Revamped and Precise, with more features and volla firewall.
@@ -27,14 +27,14 @@ Improved responsiveness with smoother transitions, refined haptics & enhanced vi
 * Improved privacy protection for notifications, clipboard access & sensitive app data.
 * Enhanced foreground service management to reduce abuse by background applications.
 * Additional hardening for phishing protection, authentication security & credential safety.
-* Alot of other privacy & security improvements.
+* A lot of other privacy & security improvements.
 
 ### Enhancements
 
 * Integrates the latest Android 16 Performance & Battery Optimizations.
 * Refined Material Design 3 Expressive UI with vibrant theming, smoother motion system & improved accessibility.
 * Improvements to security and performance implemented.
-* Improved and Updated GameSpace, with alot of fixes and improvements to make your gaming experience better. Removed the frame limits from games, so that games run at highest fps.
+* Improved and Updated GameSpace, with a lot of fixes and improvements to make your gaming experience better. Removed the frame limits from games, so that games run at highest fps.
 * Fixed the CPU overhead on older kernels, reduces system load and heating and enhances performance.
 * Integrated Volla AI Camera app for all devices on VOS 16.
 * Improved network connectivity (VoLTE/VoWiFi in roaming) for all carriers, * this feature depends on carrier.
