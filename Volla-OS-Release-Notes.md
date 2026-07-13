@@ -2,7 +2,7 @@
 
 Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
-## 26 June (pending)
+## 17 July (Volla Phone Plinius, Volla Phone Quintus, Volla Tablet pending)
 
 ### Highlights
 
