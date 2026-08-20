@@ -58,6 +58,12 @@ Improved responsiveness with smoother transitions, refined haptics & enhanced vi
 
 Volla OS 15 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 7 August 8only Volla Phone Quintus
+
+* Enables update to Volla OS 16 with a warning for users using Ubuntu Touch as a seond operating system with the multi boot feature.
+* Updates to System Apps and Services.
+* Android security update for August 2026.
+
 ## 26 May - 01 June
 
 Volla Tablet pending
