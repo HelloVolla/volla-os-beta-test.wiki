@@ -2,6 +2,17 @@
 
 Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 21 - 24 August
+
+* Introducing Volla Recovery public beta, Volla's backup solution with Volla Cloud powered by Holochain
+* Volla forewall improvement in security mode, that support extensive domain filter definitions
+* Fixes and Improvement to Volla Dynamic Island, This feature is now disabled by default.
+* Fix for fingerprint text in enrollment screen
+* Updated Fennec Browser to latest release
+* Updated system apps to latest release with bug fix for crashes in privat mode
+* August 2026 Security Patch
+* Volla Phone Quintus upgrade with kernel 6.6. _Please note, that this version does not yet support Ubuntu Touch for multi boot. This requires an update of Ubuntu Touch expected for autumn 2026._ 
+
 ## 17 July (Volla Phone Plinius, Volla Phone Quintus, Volla Tablet pending)
 
 ### Highlights
