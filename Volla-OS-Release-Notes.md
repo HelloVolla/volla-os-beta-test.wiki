@@ -432,6 +432,15 @@ Important note: BACKUP YOUR CONTACTS TO RECOVER THEM AFTER THE UPDATE, if they a
 
 <h1 id="vos12">Volla OS 12</h1>
 
+## 8 September 2026
+
+* Introducing Volla Recovery public beta as an alternative backup provider, that uses the Volla Cloud
+* June 2026 Security Patch. AOSP has dropped support for Android 12 and 13 back in March 2025. The security patches are backported from Android 14 to Android 12 by Volla .
+* Updated the APN database from latest VollaOS 16.
+* Updated all system apps to latest version indlucing fist stagle Volla Messages app and updated Volla Cloud Service.
+* Updated CarrierConfig configuration, this improves the VoLTE, VoWifi reliablity on VOS12.
+* Updated some radio configurations for better network connectivity.
+
 ## 19 March 2026
 
 - Introducing updated bootloader manager for VPX
