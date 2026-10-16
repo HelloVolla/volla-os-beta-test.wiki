@@ -2,6 +2,21 @@
 
 Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 14 - 16 October
+
+* Inroduction of secured quick settings. Users can lock quick settings tile when device is locked.
+* Introduction of Volla accessory updater as Volla's own hub to update accessory firmware. Users of a Volla Tablet can use it to update the firmware of the physical keyboard of the last batch. It solves the issue of a high sound if backlight for keys is activated.
+* Improved the user interface and reliablity of eSIM Manager.
+* Improved support for carrier services in India.
+* Tuned Android runtime and Dexpreopt configs for better performance and smoothness in operating system.
+* Fix of the cirewall Certificate KeyChainPicker issue as reported by customer of Voll Phone Quintus.
+* Fix for silent audio in video conference for Volla Phone Quintus.
+* Fix for echo in handsfree call for Volla Phone Quintus.
+* Updated microG to latest version
+* Updated APN Database for Iceland, Liechtenstein & India.
+* Updated system Apps and services to latest version.
+* September and October 2026 security patches in codebase.
+
 ## 21 - 24 August
 
 * Introducing Volla Recovery public beta, Volla's backup solution with Volla Cloud powered by Holochain
