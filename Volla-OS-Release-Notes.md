@@ -2,6 +2,15 @@
 
 Volla OS 16 is available for Volla Phone 22, Volla Phone X23, Volla Phone Quintus, Volla Phone Plinius and Volla Tablet. For Volla Phone of first generation and Volla Phone X see the <a href="#vos12">release notes for Volla OS 12</a>.
 
+## 23 - 24 November (Volla Phone Quintus pending)
+
+- Introducting Secure NFC. NFC Tap to Pay now requires device to be unlocked.
+- Improvements and fixes of Volla Firewall and Security Mode.
+- Improvements and fixes of Volla Dynamic Island Feature.
+- Fixed boot loop in charging mode (Volla Phone Plinius)
+- Integrated November 2026 Android security patches in codebase.
+- Update of System apps and services to latest version.
+
 ## 14 - 16 October
 
 * Inroduction of secured quick settings. Users can lock quick settings tile when device is locked.
